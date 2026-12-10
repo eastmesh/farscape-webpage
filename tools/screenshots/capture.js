@@ -15,6 +15,8 @@ async function run(mode) {
   const b = await chromium.launch();
   const phone = mode === 'phone';
   const ctx = await b.newContext(phone ? { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true, isMobile: true } : { viewport: { width: 1280, height: 800 } });
+  // The site's screenshots use Settings → Messages → "Use timeline bubble colours in Chat".
+  await ctx.addInitScript(() => { try { localStorage.setItem('chatBubbleColors', 'on'); } catch (e) {} });
   const p = await ctx.newPage();
   await p.goto(URL); await p.waitForTimeout(3500);
   if (mode === 'chat' || phone) { await p.click('#chatTab'); await p.waitForTimeout(1000); }
@@ -30,4 +32,4 @@ async function run(mode) {
   }
   await b.close();
 }
-(async () => { await Promise.all((only ? [only] : ['timeline','chat','settings','phone']).map(run)); })();
+(async () => { await Promise.all((only ? only.split(',') : ['timeline','chat','phone']).map(run)); })();

@@ -70,9 +70,10 @@ site shows in Field Notes · Dark, and the download buttons go to GitHub Release
 1. Build Farscape (`cargo build --release` in the farscape repo).
 2. Start the sample radio, which serves richer traffic than the repo's `tools/radio_sim.py`, over TCP on port 5055:
    `python3 tools/screenshots/sim_tcp.py`
-3. Start Farscape with a throwaway home folder: `HOME=$(mktemp -d) ./target/release/meshcore-rust-client --bind 127.0.0.1:8876`
+3. Start Farscape with a throwaway home folder: `HOME=$(mktemp -d) ./target/release/farscape --bind 127.0.0.1:8876`
 4. Connect it: `curl -X POST -H 'Origin: http://127.0.0.1:8876' -H 'Content-Type: application/json' -d '{"op":"connect","transport":"tcp","endpoint":"127.0.0.1:5055"}' http://127.0.0.1:8876/api/action`
-5. `node tools/screenshots/capture.js <out-dir>` (needs Playwright), then convert the timeline, chat and phone PNGs to WebP (quality 76; phone shots resized to
+5. `node tools/screenshots/capture.js <out-dir>` (needs Playwright; it turns on *Use timeline bubble colours in Chat*, so
+   Chat and phone shots show each sender's colour; add `chat,phone` to retake only those), then convert the timeline, chat and phone PNGs to WebP (quality 76; phone shots resized to
    520 px wide) into `img/shots/`.
 
 ## Hosting on GitHub Pages
