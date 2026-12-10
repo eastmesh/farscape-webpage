@@ -27,7 +27,7 @@
 
   // The file to put first for a platform: an installer if there is one, and the right Mac chip if known.
   function best(files, arch) {
-    var order = { Installer: 0, App: 1, Portable: 2 };
+    var order = { Installer: 0, App: 1, Archive: 2 };
     var sorted = files.slice().sort(function (a, b) {
       var k = order[a.kind] - order[b.kind];
       if (k) return k;
