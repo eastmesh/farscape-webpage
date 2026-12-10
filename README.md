@@ -10,7 +10,7 @@ GitHub Pages, Netlify, Cloudflare Pages or a plain web server.
 
 | Page | What it has |
 |---|---|
-| `index.html` | What Farscape is in plain language, three setup steps, screenshots of Timeline, Chat and Phone, the theme gallery, a few key features, and download links |
+| `index.html` | What Farscape is in plain language, three setup steps, a few key features, screenshots of Timeline, Chat and Phone, and download links |
 | `download.html` | The downloads landing page: a recommended button for the visitor’s OS, a card each for Windows, Mac and Linux with simple install steps, and what to do next. Checksums, build-from-source, uninstalling and every file and recent release on GitHub sit in a collapsed "For advanced users" section |
 
 ## Theme preview
