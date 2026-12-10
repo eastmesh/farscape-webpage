@@ -57,41 +57,6 @@ Preview locally with any static server:
 python3 -m http.server 8000
 ```
 
-## Website editor
-
-To change the site's text without touching HTML, run the editor. It's a small server on its own port (Python 3.8+,
-nothing to install) that shows the real pages with every block of text editable in place:
-
-```sh
-python3 tools/editor/server.py          # then open http://localhost:8090/
-```
-
-- Click any outlined text and type. Select text for **Bold**, *Italic*, `Code`, **Link** and **Clear**
-  (<kbd>Ctrl</kbd>+<kbd>B</kbd>, <kbd>I</kbd>, <kbd>K</kbd> work too). <kbd>Shift</kbd>+<kbd>Enter</kbd> adds a line
-  break; pasting always pastes plain text.
-- The page is the live site, so you see each edit in place, in any theme from the theme bar. **Preview** hides the
-  outlines. Changed text is highlighted.
-- Edits are kept as drafts in your browser, across both pages and reloads, until you save.
-- **Review & save** lists every change as a before-and-after diff, with Show and Undo for each. Then **Save files only**,
-  **Save and commit**, or **Save and push** (it uses this machine's git credentials). Only the changed blocks are
-  rewritten; the rest of each file is left byte for byte. If a block changed on disk since you edited it, nothing
-  is saved and the editor says which one.
-- Icons, live labels (like the theme name) and links with ids or classes inside a block are locked: the text around
-  them is editable, and they're written back exactly as they were.
-
-The public site never loads the editor: the server adds it to pages only as it sends them, and the pages themselves
-just carry `data-edit="N"` attributes marking what's editable. When you add new text to a page by hand, run
-`python3 tools/mark-editable.py` to mark it (existing numbers are kept; never renumber them).
-
-The editor listens on this computer only. To use it from another machine, give it a password; anyone with it can
-change the site, so put it behind HTTPS if it's reachable from outside your network:
-
-```sh
-FARSCAPE_EDITOR_PASSWORD='something long' python3 tools/editor/server.py --host 0.0.0.0 --port 8090
-```
-
-`--no-git` turns off the commit and push buttons.
-
 ## Browser support
 
 Like Farscape itself, the site works in current browsers and back to Safari 15.0 / iOS 15. It avoids `color-mix()` (tints
