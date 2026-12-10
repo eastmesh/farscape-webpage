@@ -8,14 +8,12 @@
 @font-face { font-family: "Ubuntu"; src: url("../fonts/Ubuntu-Light.woff2") format("woff2"); font-weight: 300; font-display: swap; }
 @font-face { font-family: "Lora"; src: url("../fonts/Lora-Variable.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
 
-/* Defaults (Standard · Dark) for the moment before js/themes.js runs, or without JavaScript. */
+/* Defaults (Field Notes · Dark, Farscape's own default) for the moment before js/themes.js runs, or without JavaScript. */
 :root {
-  --ink: #ebeff2; --muted: #b8c4cd; --surface: #202326; --input: #262e33; --button: #293238; --border: #52616b;
-  --ruler: #23282b; --track: #17191b; --lane: #14181a; --bubble: #171b1e; --chat: #292f34; --body: #13171a;
-  --header: rgba(22,27,31,.96); --accent: #7cdbc2; --active: #294c70; --outgoing: #28413d;
-  --accent-soft: rgba(124,219,194,.16); --accent-faint: rgba(124,219,194,.08); --accent-line: rgba(124,219,194,.6);
-  --border-soft: rgba(82,97,107,.5); --border-faint: rgba(82,97,107,.28); --ink-faint: rgba(235,239,242,.08);
-  --hover: #3a4248; --on-accent: #13171a; --glow: rgba(124,219,194,.22); --shadow-color: rgba(0,0,0,.42);
+  --ink: #edf1e3; --muted: #c9d6c0; --surface: #252f29; --input: #1c2721; --button: #35483c; --border: #778d74; --ruler: #344337; --track: #27382d; --lane: #1a2920; --bubble: #25362b; --chat: #2c3e31; --body: #19251d; --header: linear-gradient(115deg,#293d30,#40553d); --accent: #c5de9a; --active: #4c6848; --outgoing: #3c593e;
+  --accent-soft: rgba(197,222,154,.16); --accent-faint: rgba(197,222,154,.08); --accent-line: rgba(197,222,154,.6);
+  --border-soft: rgba(119,141,116,.5); --border-faint: rgba(119,141,116,.28); --ink-faint: rgba(237,241,227,.08);
+  --hover: rgb(79,96,83); --on-accent: #19251d; --glow: rgba(197,222,154,.22); --shadow-color: rgba(0,0,0,.42);
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
   --sans: "Ubuntu", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
   --page: 1160px;
@@ -104,6 +102,7 @@ pre code { background: none; border: 0; padding: 0; }
 
 /* ---------- Theme bar (top of every page) ---------- */
 .site-top { position: -webkit-sticky; position: sticky; top: 0; z-index: 50; }
+html:not([data-js]) .themebar { display: none; }
 .themebar { background: var(--surface); border-bottom: var(--bw) var(--bstyle) var(--border-soft); font-size: .9rem; }
 .themebar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding-top: 8px; padding-bottom: 8px; }
 .themebar-title { display: flex; align-items: center; gap: 8px; color: var(--muted); margin-right: auto; }

@@ -12,7 +12,7 @@
   'use strict';
 
   var STYLES = [
-    { id: 'modern', label: 'Modern rounded', blurb: 'Soft corners and gentle depth. The default.' },
+    { id: 'modern', label: 'Modern rounded', blurb: 'Soft corners and gentle depth.' },
     { id: 'original', label: 'Original compact', blurb: 'Tight, square-edged and dense.' },
     { id: 'logic', label: 'Logic-inspired', blurb: 'A recording-studio workstation feel with serif titles.' },
     { id: 'logic-vivid', label: 'Logic · Vivid', blurb: 'The Logic layout with bold, high-saturation message bubbles.' },
@@ -20,7 +20,7 @@
     { id: 'studio80', label: '’80s Studio Mixer', blurb: 'Colour-band header, neon underline and scanlines.' },
     { id: 'capsule', label: 'Capsule', blurb: 'Pill buttons and speech-bubble messages.' },
     { id: 'block', label: 'Block', blurb: 'Square, thick borders and hard offset shadows.' },
-    { id: 'leaf', label: 'Leaf', blurb: 'Asymmetric, organic corners.' },
+    { id: 'leaf', label: 'Leaf', blurb: 'Asymmetric, organic corners. Farscape’s default.' },
     { id: 'wire', label: 'Wire', blurb: 'Borderless, with underline-only controls.' },
     { id: 'ticket', label: 'Ticket', blurb: 'Dashed edges and monospace type.' }
   ];
@@ -28,7 +28,7 @@
   var FAMILIES = [
     { id: 'standard', label: 'Standard', blurb: 'Farscape’s own slate and teal.' },
     { id: 'aurora', label: 'Aurora', blurb: 'Deep violet and ice; a dawn-paper counterpart.' },
-    { id: 'field', label: 'Field Notes', blurb: 'Forest canvas and warm expedition paper.' },
+    { id: 'field', label: 'Field Notes', blurb: 'Forest canvas and warm expedition paper. Farscape’s default.' },
     { id: 'amber', label: 'Amber Radio', blurb: 'Warm instrument-panel glow and sunlit enamel.' },
     { id: 'ember', label: 'Ember Black', blurb: 'Near-black with an ember-orange spark.' },
     { id: 'tidepool', label: 'Tidepool', blurb: 'Deep-sea teal with a coral accent.' },
@@ -67,6 +67,7 @@
 
   var STORAGE_KEY = 'farscape-site-appearance';
   var root = document.documentElement;
+  root.setAttribute('data-js', '');  // the theme bar only shows when this script runs
 
   function hexToRgb(hex) {
     var h = hex.replace('#', '');
@@ -117,8 +118,9 @@
   function systemDefault() {
     var mm = window.matchMedia, light = false, more = false;
     try { light = mm('(prefers-color-scheme: light)').matches; more = mm('(prefers-contrast: more)').matches; } catch (e) { /* old browser */ }
-    // Farscape itself picks High Contrast on first run when the system asks for more contrast.
-    return { style: 'modern', scheme: (more ? 'contrast-' : 'standard-') + (light ? 'light' : 'dark') };
+    // Farscape starts new browsers on Leaf with Field Notes · Dark (web/app.js), and picks High Contrast
+    // instead when the system asks for more contrast, light or dark to match the system.
+    return { style: 'leaf', scheme: more ? (light ? 'contrast-light' : 'contrast-dark') : 'field-dark' };
   }
 
   function read() {

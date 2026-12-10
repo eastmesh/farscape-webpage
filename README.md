@@ -17,7 +17,8 @@ GitHub Pages, Netlify, Cloudflare Pages or a plain web server.
 
 The bar at the top of every page has Farscape's own **Theme style** and **Colour scheme** menus (11 styles × 20 schemes).
 Choosing one re-themes the whole site, and the screenshots switch to the real app in that look. The choice is
-remembered across pages, and `?style=capsule&scheme=tidepool-dark` links share a look.
+remembered across pages, and `?style=capsule&scheme=tidepool-dark` links share a look. Like Farscape, the site starts
+on **Leaf** with **Field Notes · Dark** (High Contrast when the system asks for more contrast).
 
 - `js/themes.js`: the scheme colours, copied from Farscape's `web/index.html` ("Theme surface tokens"). Update them here
   if the app's palettes change.
@@ -60,7 +61,7 @@ python3 -m http.server 8000
 
 Like Farscape itself, the site works in current browsers and back to Safari 15.0 / iOS 15. It avoids `color-mix()` (tints
 are worked out in `js/themes.js`), `:has()` and `<dialog>`, and prefixes CSS masks with `-webkit-`. Without JavaScript the
-site shows in Standard · Dark, and the download buttons go to GitHub Releases.
+site shows in Field Notes · Dark, and the download buttons go to GitHub Releases.
 
 ## Regenerating the screenshots
 
