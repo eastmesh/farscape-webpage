@@ -23,7 +23,7 @@ on **Leaf** with **Field Notes · Dark** (High Contrast when the system asks for
 - `js/themes.js`: the scheme colours, copied from Farscape's `web/index.html` ("Theme surface tokens"). Update them here
   if the app's palettes change.
 - `css/site.css`: the `[data-style="…"]` blocks give each theme style its shape, borders, shadows and type.
-- `img/shots/<mode>/<style>--<scheme>.webp`: one real screenshot per mode, style and scheme (880 in all, about 45 MB). A
+- `img/shots/<mode>/<style>--<scheme>.webp`: one real screenshot per mode (timeline, chat, phone), style and scheme (660 in all). A
   visitor only downloads the ones for the look they choose.
 
 ## Downloads
@@ -107,8 +107,8 @@ site shows in Field Notes · Dark, and the download buttons go to GitHub Release
    `python3 tools/screenshots/sim_tcp.py`
 3. Start Farscape with a throwaway home folder: `HOME=$(mktemp -d) ./target/release/meshcore-rust-client --bind 127.0.0.1:8876`
 4. Connect it: `curl -X POST -H 'Origin: http://127.0.0.1:8876' -H 'Content-Type: application/json' -d '{"op":"connect","transport":"tcp","endpoint":"127.0.0.1:5055"}' http://127.0.0.1:8876/api/action`
-5. `node tools/screenshots/capture.js <out-dir>` and `node tools/screenshots/fixed.js <out-dir>` (needs Playwright),
-   then convert the PNGs to WebP (quality 76; phone shots resized to 520 px wide) into `img/shots/`.
+5. `node tools/screenshots/capture.js <out-dir>` (needs Playwright), then convert the timeline, chat and phone PNGs to WebP (quality 76; phone shots resized to
+   520 px wide) into `img/shots/`.
 
 ## Hosting on GitHub Pages
 

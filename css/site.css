@@ -202,8 +202,6 @@ section { padding: 80px 0; }
 .phone-frame { max-width: 300px; margin: 0 auto; border-radius: 38px; padding: 10px; background: #0b0c0e; border: 1px solid var(--border); box-shadow: var(--sh-shot); }
 .phone-frame .shot-frame { border-radius: 30px; border: 0; box-shadow: none; }
 [data-style="block"] .phone-frame, [data-style="ticket"] .phone-frame { border-radius: 26px; }
-.eink-frame { max-width: 420px; margin: 0 auto; padding: 22px 18px 40px; border-radius: 22px; background: #2b2b2b; box-shadow: var(--sh-shot); }
-.eink-frame .shot-frame { border-radius: 2px; border: 0; box-shadow: none; filter: grayscale(1); }
 
 /* ---------- Cards and grids ---------- */
 .grid { display: grid; gap: 22px; }
