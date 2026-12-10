@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-style="modern">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Farscape for Windows, macOS and Linux</title>
+<meta name="description" content="Download Farscape, the web-based MeshCore companion client, for Windows, macOS (Apple Silicon and Intel) and Linux.">
+<meta name="theme-color" content="#202326">
+<link rel="icon" href="img/brand/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/brand/app-192.png">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/themes.js"></script>
+<script src="js/config.js" defer></script>
+<script src="js/releases.js" defer></script>
+<script src="js/site.js" defer></script>
+<script src="js/download.js" defer></script>
+</head>
+<body>
+<!-- partial:icons -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7" r="1.2"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></symbol>
+  <symbol id="i-windows" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.1 10.4 4v7.1H3zM11.4 3.9 21 2.5v8.6h-9.6zM3 12.1h7.4v7.1L3 18.1zM11.4 12.1H21v8.6l-9.6-1.4z"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.4-4.2zM14 5.3c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></symbol>
+  <symbol id="i-linux" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c-2.3 0-3.6 2-3.6 4.6 0 1.4-.5 2.6-1.5 4-1.3 1.8-2.4 3.9-2.4 6 0 .9.3 1.6.8 2.1"/><path d="M12 2.5c2.3 0 3.6 2 3.6 4.6 0 1.4.5 2.6 1.5 4 1.3 1.8 2.4 3.9 2.4 6 0 .9-.3 1.6-.8 2.1"/><path d="M5.3 19.2c-.9.4-1.6 1-1.3 1.6.4.8 2.6.7 4 .5 1-.2 1.5-.9 1.2-1.9l-.6-2.2-1.9-.7-1.4 2.7zM18.7 19.2c.9.4 1.6 1 1.3 1.6-.4.8-2.6.7-4 .5-1-.2-1.5-.9-1.2-1.9l.6-2.2 1.9-.7 1.4 2.7z"/><path d="M9.2 20.2c1.8.5 3.8.5 5.6 0"/><circle cx="10.4" cy="6.6" r=".6" fill="currentColor"/><circle cx="13.6" cy="6.6" r=".6" fill="currentColor"/><path d="M10.6 8.8 12 9.9l1.4-1.1"/></symbol>
+  <symbol id="i-timeline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h7M13 6h8M3 12h4M10 12h11M3 18h10M16 18h5"/><path d="M8.5 3v18" stroke-dasharray="2 2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></symbol>
+  <symbol id="i-radio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="16" height="12" rx="2"/><path d="M8 9 17 3"/><circle cx="9" cy="15" r="2.2"/><path d="M14 13.5h3M14 16.5h3"/></symbol>
+  <symbol id="i-browser" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.5 6.5h.01M9 6.5h.01"/></symbol>
+  <symbol id="i-devices" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="1.5"/><path d="M6 18h6M9 14v4"/><rect x="17" y="8" width="5" height="12" rx="1.2"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8.5 7h7M8.5 10.5h7M8.5 14h4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-keyboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+  <symbol id="i-brush" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18.4 2.6a2 2 0 0 1 3 3L11 16l-3-3z"/><path d="M7 14c-1.7 0-3 1.3-3 3 0 1.4-1 2.5-2 3 1 .7 2.3 1 3.5 1C8 21 10 19 10 17z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="m7 9 3 3-3 3M12.5 15h4.5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></symbol>
+</svg>
+<!-- /partial:icons -->
+<!-- partial:top -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="site-top">
+  <div class="themebar" role="region" aria-label="Preview Farscape’s themes">
+    <div class="wrap">
+      <span class="themebar-title"><svg aria-hidden="true"><use href="#i-palette"/></svg><span>Try Farscape’s looks<span class="long">: the whole site changes to match</span></span></span>
+      <label><span>Theme style</span> <select id="pickStyle" aria-label="Theme style"></select></label>
+      <label><span>Colour scheme</span> <select id="pickScheme" aria-label="Colour scheme"></select></label>
+      <button type="button" id="toggleBrightness" class="icon-only" aria-label="Switch between dark and light"><svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <button type="button" id="shuffleTheme" title="A random style and scheme"><svg aria-hidden="true"><use href="#i-shuffle"/></svg><span class="lbl">Surprise me</span></button>
+      <button type="button" id="resetTheme" class="icon-only" title="Back to the default look" aria-label="Back to the default look"><svg aria-hidden="true"><use href="#i-reset"/></svg></button>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Farscape home"><span class="wordmark" role="img" aria-label="Farscape"></span></a>
+      <nav class="nav" aria-label="Main">
+        <a class="hide-sm" href="index.html#what">What it is</a>
+        <a class="hide-sm" href="index.html#modes">Screenshots</a>
+        <a class="hide-sm" href="index.html#themes">Themes</a>
+        <a class="gh" href="https://github.com/eastmesh/farscape" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a>
+        <a class="btn btn-primary" href="download.html">Download</a>
+      </nav>
+    </div>
+  </header>
+</div>
+<!-- /partial:top -->
+
+<main id="main">
+  <section class="dl-hero hero textured">
+    <div class="wrap">
+      <span class="eyebrow">Downloads</span>
+      <h1>Download Farscape</h1>
+      <p class="lead center">Install Farscape on the computer your MeshCore radio is attached to. Then open it in a browser on that computer, or on any phone, tablet or computer on the same network.</p>
+      <div class="release-line" id="releaseLine">
+        <span class="badge" id="releaseTag">Latest release</span>
+        <span id="releaseDate">Fetching the newest files from GitHub…</span>
+        <a id="releaseNotes" href="https://github.com/eastmesh/farscape/releases" rel="noopener">Release notes</a>
+      </div>
+      <div class="recommended" id="recommended">
+        <a class="btn btn-primary btn-lg" id="recommendedBtn" href="https://github.com/eastmesh/farscape/releases" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-download"/></svg>
+          <span class="btn-text"><span id="recommendedTitle">Choose your platform below</span><small id="recommendedSub">or browse every release on GitHub</small></span>
+        </a>
+      </div>
+      <p class="status-line" id="dlStatus" role="status"></p>
+    </div>
+  </section>
+
+  <section style="padding-top:24px">
+    <div class="wrap">
+      <div class="platforms">
+        <article class="card platform" id="windows" data-platform="windows">
+          <div class="platform-head"><svg aria-hidden="true"><use href="#i-windows"/></svg><h2>Windows</h2><span class="badge you" hidden>Your system</span></div>
+          <p class="note">64-bit Windows on Intel and AMD processors (x86_64).</p>
+          <div class="files" data-files></div>
+          <details>
+            <summary>How to run it</summary>
+            <ol>
+              <li>Download the file above. For a <code>.zip</code>, right-click it and choose <strong>Extract All</strong>.</li>
+              <li>Open the folder and double-click <code>meshcore-rust-client.exe</code>. If SmartScreen warns about an unrecognised app, choose <strong>More info → Run anyway</strong>.</li>
+              <li>If Windows Firewall asks, allow access on <strong>private</strong> networks so other devices at home can connect.</li>
+              <li>Open <a href="http://127.0.0.1:8876/">http://127.0.0.1:8876/</a> in your browser.</li>
+            </ol>
+          </details>
+        </article>
+
+        <article class="card platform" id="macos" data-platform="macos">
+          <div class="platform-head"><svg aria-hidden="true"><use href="#i-apple"/></svg><h2>macOS</h2><span class="badge you" hidden>Your system</span></div>
+          <p class="note">Apple Silicon (M1 and later) and Intel Macs. Not sure which you have? Apple menu → <strong>About This Mac</strong>: “Chip” means Apple Silicon, “Processor” means Intel.</p>
+          <div class="files" data-files></div>
+          <details>
+            <summary>How to run it</summary>
+            <ol>
+              <li>Download the file for your Mac. Double-click a <code>.tar.gz</code> to unpack it.</li>
+              <li>Open <strong>Terminal</strong>, drag <code>meshcore-rust-client</code> from the unpacked folder into the window, and press Return.</li>
+              <li>If macOS says the developer can’t be verified, open <strong>System Settings → Privacy &amp; Security</strong> and choose <strong>Open Anyway</strong>, then run it again.</li>
+              <li>Allow Bluetooth access if you connect your radio over Bluetooth LE.</li>
+              <li>Open <a href="http://127.0.0.1:8876/">http://127.0.0.1:8876/</a> in your browser.</li>
+            </ol>
+          </details>
+        </article>
+
+        <article class="card platform" id="linux" data-platform="linux">
+          <div class="platform-head"><svg aria-hidden="true"><use href="#i-linux"/></svg><h2>Linux</h2><span class="badge you" hidden>Your system</span></div>
+          <p class="note">64-bit x86_64. The installer below sets Farscape up as a service on Debian, Ubuntu, Linux Mint and related distributions.</p>
+          <div class="files" data-files></div>
+          <details open>
+            <summary>Install as a service (recommended)</summary>
+            <p class="small" style="margin-top:10px">Run as the user who should own the service, not as root. It starts at boot and can update itself from Settings → Updates.</p>
+<pre><code>git clone https://github.com/eastmesh/farscape.git
+cd farscape
+./scripts/install.sh</code></pre>
+            <p class="small">See the <a href="https://github.com/eastmesh/farscape/blob/main/INSTALL.md" rel="noopener">install guide</a> for options.</p>
+          </details>
+          <details>
+            <summary>Run the portable build</summary>
+            <ol>
+              <li>Download and unpack: <code>tar xzf meshcore-rust-client-*-linux-x86_64.tar.gz</code></li>
+              <li>Run <code>./meshcore-rust-client</code> from the unpacked folder. It runs in the foreground and doesn’t update itself.</li>
+              <li>Open <a href="http://127.0.0.1:8876/">http://127.0.0.1:8876/</a> in your browser.</li>
+            </ol>
+          </details>
+        </article>
+      </div>
+
+      <div class="callout" style="margin-top:36px" id="mobileNote" hidden>
+        <svg aria-hidden="true"><use href="#i-info"/></svg>
+        <div><p><strong>On a phone or tablet?</strong> There’s nothing to install on it. Install Farscape on the computer your radio is attached to, then open that computer’s address, such as <code>http://192.168.1.20:8876/</code>, in your browser here. On iPhone and iPad, Share → <strong>Add to Home Screen</strong> opens it like an app.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div>
+          <h2>After installing</h2>
+          <ol>
+            <li>Open <code>http://127.0.0.1:8876/</code> on the computer running Farscape.</li>
+            <li>Go to <strong>Settings → Connection</strong> and choose your radio: USB serial, Bluetooth LE or TCP.</li>
+            <li>On other devices on your network, open <code>http://&lt;that computer’s IP&gt;:8876/</code>.</li>
+            <li>Pick a look under <strong>Settings → Appearance</strong>. Liked one here? It’s the same menus.</li>
+          </ol>
+          <div class="callout warn">
+            <svg aria-hidden="true"><use href="#i-shield"/></svg>
+            <div><p>Farscape has no login or TLS. Anyone who can reach it can read and send messages and change settings, so keep it on networks you trust and never expose it to the internet. To keep it to one computer, start it with <code>--bind 127.0.0.1:8876</code>.</p></div>
+          </div>
+        </div>
+        <div>
+          <h2>Check your download</h2>
+          <p>Each release includes <a id="sumsLink" href="https://github.com/eastmesh/farscape/releases" rel="noopener"><code>SHA256SUMS.txt</code></a>. Compare its line for your file with:</p>
+<pre><code><span class="muted"># Windows (PowerShell)</span>
+Get-FileHash .\meshcore-rust-client-*.zip -Algorithm SHA256
+<span class="muted"># macOS</span>
+shasum -a 256 meshcore-rust-client-*.tar.gz
+<span class="muted"># Linux</span>
+sha256sum -c SHA256SUMS.txt --ignore-missing</code></pre>
+          <h2 style="margin-top:36px">Build from source</h2>
+          <p>With <a href="https://rustup.rs/" rel="noopener">Rust</a> installed:</p>
+<pre><code>git clone https://github.com/eastmesh/farscape.git
+cd farscape
+cargo run --locked --release</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div class="card">
+          <h2 style="font-size:1.5rem">All files in this release</h2>
+          <div class="table-wrap">
+            <table class="list-table">
+              <thead><tr><th>File</th><th>Size</th></tr></thead>
+              <tbody id="allFiles"><tr><td colspan="2" class="muted">Loading…</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h2 style="font-size:1.5rem">On GitHub</h2>
+          <ul class="releases-list" id="releaseHistory">
+            <li class="muted">Loading…</li>
+          </ul>
+          <div class="btn-row" style="margin-top:20px">
+            <a class="btn" href="https://github.com/eastmesh/farscape/releases" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>All releases</a>
+            <a class="btn" href="https://github.com/eastmesh/farscape" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>Source code</a>
+            <a class="btn" href="https://github.com/eastmesh/farscape-theme-tool/releases/latest" rel="noopener"><svg aria-hidden="true"><use href="#i-brush"/></svg>Theme Tool</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <span class="wordmark" role="img" aria-label="Farscape"></span>
+      <p>A web-based MeshCore companion client and host service. Free software under the <a href="https://github.com/eastmesh/farscape/blob/main/LICENSE" rel="noopener">GPL-3.0-only</a> licence.</p>
+      <p class="small">Based on <a href="https://github.com/sblandford/meshcore-rust-client" rel="noopener">sblandford/meshcore-rust-client</a>. Independent software, compatible with MeshCore radios; not affiliated with or endorsed by the MeshCore project.</p>
+    </div>
+    <div>
+      <h3>Farscape</h3>
+      <ul>
+        <li><a href="index.html#what">What it is</a></li>
+        <li><a href="index.html#modes">Screenshots</a></li>
+        <li><a href="index.html#themes">Themes</a></li>
+        <li><a href="index.html#features">Features</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Download</h3>
+      <ul>
+        <li><a href="download.html#windows">Windows</a></li>
+        <li><a href="download.html#macos">macOS</a></li>
+        <li><a href="download.html#linux">Linux</a></li>
+        <li><a href="https://github.com/eastmesh/farscape/releases" rel="noopener">All releases on GitHub</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>GitHub</h3>
+      <ul>
+        <li><a href="https://github.com/eastmesh/farscape" rel="noopener">Source code</a></li>
+        <li><a href="https://github.com/eastmesh/farscape/blob/main/INSTALL.md" rel="noopener">Install guide</a></li>
+        <li><a href="https://github.com/eastmesh/farscape/issues" rel="noopener">Report an issue</a></li>
+        <li><a href="https://github.com/eastmesh/farscape-theme-tool/releases/latest" rel="noopener">Farscape Theme Tool</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<!-- /partial:footer -->
+</body>
+</html>

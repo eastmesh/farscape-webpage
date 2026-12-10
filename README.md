@@ -1,0 +1,86 @@
+# Farscape website
+
+The public website for [Farscape](https://github.com/eastmesh/farscape): what it is, screenshots of every mode, a live
+preview of its themes, and a downloads page that always offers the newest GitHub release.
+
+It's a plain static site (HTML, CSS and a little JavaScript, with no build or dependencies), so any static host works:
+GitHub Pages, Netlify, Cloudflare Pages or a plain web server.
+
+## Pages
+
+| Page | What it has |
+|---|---|
+| `index.html` | What Farscape is, how it works, screenshots of Timeline, Chat, Settings, Phone, E-reader and Lite, the theme gallery, features, and download links |
+| `download.html` | The downloads landing page: a recommended button for the visitor's OS, a card each for Windows, macOS and Linux, install steps, checksums, build-from-source, and every file and recent release on GitHub |
+
+## Theme preview
+
+The bar at the top of every page has Farscape's own **Theme style** and **Colour scheme** menus (11 styles × 20 schemes).
+Choosing one re-themes the whole site, and the screenshots switch to the real app in that look. The choice is
+remembered across pages, and `?style=capsule&scheme=tidepool-dark` links share a look.
+
+- `js/themes.js`: the scheme colours, copied from Farscape's `web/index.html` ("Theme surface tokens"). Update them here
+  if the app's palettes change.
+- `css/site.css`: the `[data-style="…"]` blocks give each theme style its shape, borders, shadows and type.
+- `img/shots/<mode>/<style>--<scheme>.webp`: one real screenshot per mode, style and scheme (880 in all, about 45 MB). A
+  visitor only downloads the ones for the look they choose.
+
+## Downloads
+
+`js/download.js` reads the newest release of `eastmesh/farscape` from the GitHub API and sorts its files by platform. Which
+file counts as which platform is set in **`js/config.js`**. Installers are listed first (`.msi`, `.exe` setup, `.dmg`,
+`.pkg`, `.AppImage`, `.deb`, `.rpm`), so when releases start including them they become the main download
+automatically, with the portable archives still offered underneath. If a new installer's file name doesn't match a pattern
+there, add one.
+
+If GitHub can't be reached (offline, or the API's 60-requests-an-hour limit per visitor), the buttons link to the
+releases page instead. Results are cached for 15 minutes per browser tab.
+
+`includePrereleases` is `true` because every release so far is a beta. Set it to `false` once there are stable
+releases, to offer only those.
+
+## Editing
+
+The theme bar, header, footer and icons are shared by both pages. Edit them in `partials/`, then run:
+
+```sh
+python3 tools/sync-partials.py
+```
+
+That copies them into every page between the `<!-- partial:NAME -->` markers. It's the only build step, and the
+pages work without it.
+
+Preview locally with any static server:
+
+```sh
+python3 -m http.server 8000
+```
+
+## Browser support
+
+Like Farscape itself, the site works in current browsers and back to Safari 15.0 / iOS 15. It avoids `color-mix()` (tints
+are worked out in `js/themes.js`), `:has()` and `<dialog>`, and prefixes CSS masks with `-webkit-`. Without JavaScript the
+site shows in Standard · Dark, and the download buttons go to GitHub Releases.
+
+## Regenerating the screenshots
+
+`tools/screenshots/` has what made them:
+
+1. Build Farscape (`cargo build --release` in the farscape repo).
+2. Start the sample radio, which serves richer traffic than the repo's `tools/radio_sim.py`, over TCP on port 5055:
+   `python3 tools/screenshots/sim_tcp.py`
+3. Start Farscape with a throwaway home folder: `HOME=$(mktemp -d) ./target/release/meshcore-rust-client --bind 127.0.0.1:8876`
+4. Connect it: `curl -X POST -H 'Origin: http://127.0.0.1:8876' -H 'Content-Type: application/json' -d '{"op":"connect","transport":"tcp","endpoint":"127.0.0.1:5055"}' http://127.0.0.1:8876/api/action`
+5. `node tools/screenshots/capture.js <out-dir>` and `node tools/screenshots/fixed.js <out-dir>` (needs Playwright),
+   then convert the PNGs to WebP (quality 76; phone shots resized to 520 px wide) into `img/shots/`.
+
+## Hosting on GitHub Pages
+
+Settings → Pages → *Deploy from a branch* → `main` / root. This repository is private: GitHub Pages for private
+repositories needs a paid GitHub plan, and the published site is still public. To keep the repository free and private,
+host on Netlify or Cloudflare Pages instead, or make the repository public.
+
+## Licences
+
+Site content: GPL-3.0-only, as Farscape. Screenshots and brand images are from Farscape. Fonts: Ubuntu Light (Ubuntu
+Font Licence, `fonts/UFL.txt`) and Lora (SIL OFL 1.1, `fonts/Lora-OFL.txt`), subset to WOFF2.
