@@ -368,3 +368,8 @@ section { padding: 80px 0; }
 .site-footer a { color: var(--muted); }
 .site-footer a:hover { color: var(--accent); }
 .site-footer .wordmark { margin-bottom: 14px; }
+
+/* ---------- Advanced (collapsed) section on the downloads page ---------- */
+.advanced > summary { cursor: pointer; color: var(--accent); font-size: 1.05rem; padding: 14px 0; }
+.advanced h3 { margin-top: 1.6em; }
+.advanced h3:first-child { margin-top: 0; }

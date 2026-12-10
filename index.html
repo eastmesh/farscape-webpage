@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Farscape: a MeshCore client with a timeline</title>
-<meta name="description" content="Farscape runs on the computer attached to your MeshCore radio and serves a web app to any browser on your network: a DAW-style conversation timeline, chat, 11 theme styles and 20 colour schemes.">
+<title>Farscape: your MeshCore radio on every screen</title>
+<meta name="description" content="Farscape lets you read and send your MeshCore radio messages from any phone, tablet or computer in the house. Free for Windows, Mac and Linux.">
 <meta name="theme-color" content="#252f29">
-<meta property="og:title" content="Farscape: a MeshCore client with a timeline">
-<meta property="og:description" content="Every channel and conversation on its own track. Run it beside your radio, open it in any browser.">
+<meta property="og:title" content="Farscape: your MeshCore radio on every screen">
+<meta property="og:description" content="Read and send your MeshCore messages from any phone, tablet or computer in the house.">
 <meta property="og:image" content="img/og.png">
 <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="img/brand/app-192.png">
@@ -87,21 +87,21 @@
   <section class="hero textured">
     <div class="wrap">
       <div class="hero-copy">
-        <span class="eyebrow" data-edit="1">MeshCore companion client</span>
-        <h1 data-edit="2">Your mesh radio, <span class="accent">on a timeline.</span></h1>
-        <p class="lead" data-edit="3">Farscape runs on the computer your radio is plugged into and serves a web app to every browser on your network. Each channel and conversation gets its own track, laid out over time like a recording studio, with a full chat view beside it.</p>
+        <span class="eyebrow" data-edit="1">For MeshCore radios</span>
+        <h1 data-edit="2">Your mesh radio, <span class="accent">on every screen.</span></h1>
+        <p class="lead" data-edit="3">Farscape lets you read and send your MeshCore messages from any phone, tablet or computer in the house. Plug your radio into one computer, and every screen at home can join in.</p>
         <div class="btn-row">
           <a class="btn btn-primary btn-lg" href="download.html" id="heroDownload"><svg aria-hidden="true"><use href="#i-download"/></svg><span class="btn-text"><span data-os-label>Download Farscape</span><small data-release-label>Windows, macOS and Linux</small></span></a>
-          <a class="btn btn-lg" href="https://github.com/eastmesh/farscape" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>View on GitHub</a>
+          <a class="btn btn-lg" href="#modes">See it in action</a>
         </div>
-        <p class="hero-meta" data-edit="4">Free and open source (GPL-3.0). Connects over USB serial, Bluetooth LE or TCP.</p>
+        <p class="hero-meta" data-edit="4">Free, and works with radios connected by USB or Bluetooth.</p>
       </div>
       <figure class="shot">
         <a class="shot-frame" data-shot-link="timeline" href="img/shots/timeline/leaf--field-dark.webp">
-          <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>http://radio-pc.local:8876/</span></span>
-          <img data-shot="timeline" src="img/shots/timeline/leaf--field-dark.webp" width="1280" height="800" alt="Farscape's timeline: a track for each channel and conversation, with sender-coloured message bubbles laid out over time, playback controls and a shared message box.">
+          <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Farscape</span></span>
+          <img data-shot="timeline" src="img/shots/timeline/leaf--field-dark.webp" width="1280" height="800" alt="Farscape's timeline: a row for each channel and conversation, with colourful message bubbles laid out by time.">
         </a>
-        <figcaption data-edit="5">The real app, in its default look, <strong data-look-name>Leaf with Field Notes · Dark</strong>. Change the look at the top of the page.</figcaption>
+        <figcaption data-edit="5">Every channel and conversation on its own row, so you can see who said what, and when.</figcaption>
       </figure>
     </div>
   </section>
@@ -109,47 +109,42 @@
   <!-- What it is -->
   <section id="what" class="section-alt">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head center">
         <span class="eyebrow" data-edit="6">What is Farscape?</span>
         <h2 data-edit="7">One radio, every screen in the house.</h2>
-        <p class="lead" data-edit="8">MeshCore radios send short text messages across a mesh of low-power LoRa nodes, with no phone network or internet. Farscape is a client for your MeshCore companion radio that you reach through a web browser: start it on the computer attached to the radio, then open it on that computer, a laptop, a tablet, a phone, or even an e-reader.</p>
+        <p class="lead" data-edit="8">MeshCore radios let you send text messages to people nearby without mobile signal or internet. Farscape gives those messages a big, easy-to-read home on your screens.</p>
       </div>
-      <div class="grid grid-4">
+      <div class="grid grid-3">
         <div class="card">
           <div class="icon"><svg aria-hidden="true"><use href="#i-timeline"/></svg></div>
-          <h3 data-edit="9">A timeline, not just a list</h3>
-          <p data-edit="10">Inspired by audio workstations. Channels, rooms and direct messages sit on parallel tracks, so you can see who was talking where, and when, at a glance, then play it back faster than real time.</p>
+          <h3 data-edit="9">See the whole conversation</h3>
+          <p data-edit="10">Each channel gets its own row, laid out by time. Catch up on what you missed at a glance, or replay it at speed.</p>
         </div>
         <div class="card">
-          <div class="icon"><svg aria-hidden="true"><use href="#i-browser"/></svg></div>
-          <h3 data-edit="11">Runs in any browser</h3>
-          <p data-edit="12">Nothing to install on the devices you read from. Every browser on your network shares the same live connection and the same message box, and current browsers back to iOS 15 are supported.</p>
-        </div>
-        <div class="card">
-          <div class="icon"><svg aria-hidden="true"><use href="#i-radio"/></svg></div>
-          <h3 data-edit="13">USB, Bluetooth or TCP</h3>
-          <p data-edit="14">Connect a companion radio by USB serial, Bluetooth LE or TCP (subject to your OS and firmware). Farscape remembers it and reconnects after a restart.</p>
+          <div class="icon"><svg aria-hidden="true"><use href="#i-devices"/></svg></div>
+          <h3 data-edit="11">Use it on any device</h3>
+          <p data-edit="12">Open Farscape in the web browser on your phone, tablet, laptop, even an e-reader. Nothing extra to install on them.</p>
         </div>
         <div class="card">
           <div class="icon"><svg aria-hidden="true"><use href="#i-palette"/></svg></div>
           <h3 data-edit="15">Make it yours</h3>
-          <p data-edit="16">11 theme styles and 20 colour schemes, mixed freely. Per-track colours, emojis and sounds; custom themes from the Farscape Theme Tool.</p>
+          <p data-edit="16">Lots of looks to choose from, plus your own colours and sounds for each conversation.</p>
         </div>
       </div>
 
-      <h2 style="margin-top:72px" class="center" data-edit="17">How it works</h2>
+      <h2 style="margin-top:72px" class="center" data-edit="17">Up and running in three steps</h2>
       <div class="grid grid-3 how" style="margin-top:40px">
         <div class="card">
-          <h3 data-edit="18">Install it beside your radio</h3>
-          <p data-edit="19">Download Farscape for Windows, macOS or Linux and run it on the computer your companion radio is attached to. Its installer sets it to start by itself, and on Linux one command does the lot.</p>
+          <h3 data-edit="18">Install it</h3>
+          <p data-edit="19">Download Farscape onto the computer your radio is plugged into. It works on Windows, Mac and Linux.</p>
         </div>
         <div class="card">
-          <h3 data-edit="20">Connect the radio</h3>
-          <p data-edit="21">Open <code>http://127.0.0.1:8876/</code>, go to Settings → Connection, and choose your radio over USB serial, Bluetooth LE or TCP.</p>
+          <h3 data-edit="20">Connect your radio</h3>
+          <p data-edit="21">Open Farscape, go to Settings and choose how your radio is connected: USB cable or Bluetooth.</p>
         </div>
         <div class="card">
           <h3 data-edit="22">Open it anywhere at home</h3>
-          <p data-edit="23">On other devices on your network, browse to the host’s address, for example <code>http://192.168.1.20:8876/</code>. On iPhone, Share → Add to Home Screen opens Farscape as an app.</p>
+          <p data-edit="23">On your phone or tablet, open Farscape in the browser and add it to your home screen, just like an app.</p>
         </div>
       </div>
     </div>
@@ -159,38 +154,27 @@
   <section id="modes">
     <div class="wrap">
       <div class="section-head center">
-        <span class="eyebrow" data-edit="24">Screenshots</span>
-        <h2 data-edit="25">Many ways to read the mesh</h2>
-        <p class="lead" data-edit="26">These are real screenshots of Farscape, taken with its built-in radio simulator. They follow the theme you choose at the top of the page.</p>
+        <span class="eyebrow" data-edit="24">See it in action</span>
+        <h2 data-edit="25">Read your messages your way</h2>
+        <p class="lead" data-edit="26">These are real screenshots. Try a different look at the top of the page and they change to match.</p>
       </div>
-      <p class="shot-note"><svg width="18" height="18" aria-hidden="true"><use href="#i-palette"/></svg><span>Showing <strong data-look-name>Leaf with Field Notes · Dark</strong></span><button type="button" class="btn" style="min-height:34px;padding:4px 12px" data-shuffle>Try another look</button></p>
-      <nav class="tabs" aria-label="Modes">
-        <a href="#mode-timeline">Timeline</a>
-        <a href="#mode-chat">Chat</a>
-        <a href="#mode-settings">Settings</a>
-        <a href="#mode-phone">Phone and tablet</a>
-        <a href="#mode-eink">E-reader</a>
-        <a href="#mode-lite">Lite page</a>
-      </nav>
 
       <article class="mode" id="mode-timeline">
         <div class="mode-media">
           <figure class="shot">
             <a class="shot-frame" data-shot-link="timeline" href="img/shots/timeline/leaf--field-dark.webp">
-              <img data-shot="timeline" src="img/shots/timeline/leaf--field-dark.webp" width="1280" height="800" loading="lazy" alt="The timeline view, with tracks for Public, #test, #hiking and #weather.">
+              <img data-shot="timeline" src="img/shots/timeline/leaf--field-dark.webp" width="1280" height="800" loading="lazy" alt="The timeline view, with rows for Public, #test, #hiking and #weather.">
             </a>
           </figure>
         </div>
         <div>
           <span class="eyebrow" data-edit="27">Timeline</span>
-          <h3 style="font-size:1.6rem" data-edit="28">Every conversation on its own track</h3>
-          <p data-edit="29">The timeline opens by default. Each channel, room and direct conversation gets a track, and each message sits at the moment it was heard, coloured by sender.</p>
+          <h3 style="font-size:1.6rem" data-edit="28">Every conversation on its own row</h3>
+          <p data-edit="29">See all your channels side by side, with each message placed at the time it arrived.</p>
           <ul>
-            <li data-edit="30">Drag to pan, zoom from minutes to hours, and pinch to resize every track at once.</li>
-            <li data-edit="31">Playback from 1× to 128×, forwards or in reverse, with Classic, Seven-segment, LED, Flip, Terminal and Minimal clock faces.</li>
-            <li data-edit="32">Follow the live edge, or step message by message with <kbd>J</kbd> and <kbd>L</kbd>.</li>
-            <li data-edit="33">Track groups gather channels under one collapsible bar with its own emoji and colour.</li>
-            <li data-edit="34">Press and hold a message to enlarge it, then swipe through the track.</li>
+            <li data-edit="30">Scroll back to catch up on what you missed.</li>
+            <li data-edit="31">Press play to replay the day at speed.</li>
+            <li data-edit="33">Group channels together to keep things tidy.</li>
           </ul>
         </div>
       </article>
@@ -199,45 +183,23 @@
         <div class="mode-media">
           <figure class="shot">
             <a class="shot-frame" data-shot-link="chat" href="img/shots/chat/leaf--field-dark.webp">
-              <img data-shot="chat" src="img/shots/chat/leaf--field-dark.webp" width="1280" height="800" loading="lazy" alt="Chat view: the Public channel's messages beside a side panel of recent chats and channels.">
+              <img data-shot="chat" src="img/shots/chat/leaf--field-dark.webp" width="1280" height="800" loading="lazy" alt="Chat view: the Public channel's messages beside a list of recent chats and channels.">
             </a>
           </figure>
         </div>
         <div>
           <span class="eyebrow" data-edit="35">Chat</span>
-          <h3 style="font-size:1.6rem" data-edit="36">A familiar chat, side by side</h3>
-          <p data-edit="37">Switch to Chat for a classic message view. On computers and tablets a side panel lists recent chats with unread counts, your groups, channels, direct messages and rooms.</p>
+          <h3 style="font-size:1.6rem" data-edit="36">A familiar chat view</h3>
+          <p data-edit="37">Prefer something simpler? Switch to Chat for a message view that works just like the messaging apps you already know.</p>
           <ul>
-            <li data-edit="38">Companions and rooms show their route and when they were last heard.</li>
-            <li data-edit="39">Mention people with <code>@</code>; <code>#channel</code> names in messages are links.</li>
-            <li data-edit="40">Reply, copy, favourite, or jump to the same message on the timeline.</li>
-            <li data-edit="41">Add contacts from a public key, a <code>meshcore://</code> link or a share code.</li>
+            <li data-edit="38">See your recent chats and unread messages.</li>
+            <li data-edit="40">Reply to messages and mention people by name.</li>
+            <li data-edit="41">Add new contacts from a link or share code.</li>
           </ul>
         </div>
       </article>
 
-      <article class="mode" id="mode-settings">
-        <div class="mode-media">
-          <figure class="shot">
-            <a class="shot-frame" data-shot-link="settings" href="img/shots/settings/leaf--field-dark.webp">
-              <img data-shot="settings" src="img/shots/settings/leaf--field-dark.webp" width="1280" height="800" loading="lazy" alt="Settings open on the Appearance page, with Theme style and Color scheme menus.">
-            </a>
-          </figure>
-        </div>
-        <div>
-          <span class="eyebrow" data-edit="42">Settings</span>
-          <h3 style="font-size:1.6rem" data-edit="43">Your radio and your browser, in one place</h3>
-          <p data-edit="44">Settings are grouped down the side: <strong>Companion</strong> (connection, radio, device, contacts, advanced), <strong>This browser</strong> (appearance, messages, timeline, clocks, groups, shortcuts, profile) and <strong>Farscape</strong> (updates).</p>
-          <ul>
-            <li data-edit="45">Pick a theme style and colour scheme under Appearance, exactly as at the top of this page.</li>
-            <li data-edit="46">Radio settings, channels, diagnostics and firmware-supported advanced controls.</li>
-            <li data-edit="47">Save profiles on the server so every browser can share the same setup.</li>
-            <li data-edit="48">Customisable keyboard shortcuts.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="mode flip narrow-media" id="mode-phone">
+      <article class="mode narrow-media" id="mode-phone">
         <div class="mode-media">
           <div class="phone-frame">
             <a class="shot-frame" data-shot-link="phone" href="img/shots/phone/leaf--field-dark.webp">
@@ -247,52 +209,9 @@
         </div>
         <div>
           <span class="eyebrow" data-edit="49">Phone and tablet</span>
-          <h3 style="font-size:1.6rem" data-edit="50">At home on a small screen</h3>
-          <p data-edit="51">The same app adapts to phones and tablets, with touch gestures throughout: press and hold, swipe, double-tap and pinch.</p>
-          <ul>
-            <li data-edit="52">Settings become tabs across the top on phones.</li>
-            <li data-edit="53">Add Farscape to your home screen to open it like an app.</li>
-            <li data-edit="54">Fullscreen focus mode hides the header and toolbar.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="mode narrow-media" id="mode-eink">
-        <div class="mode-media">
-          <div class="eink-frame">
-            <a class="shot-frame" href="img/shots/fixed/eink.webp">
-              <img src="img/shots/fixed/eink.webp" width="758" height="1024" loading="lazy" alt="The black-and-white e-reader timeline: messages listed down the page with large Earlier and Refresh buttons.">
-            </a>
-          </div>
-        </div>
-        <div>
-          <span class="eyebrow" data-edit="55">E-reader</span>
-          <h3 style="font-size:1.6rem" data-edit="56">Even on a Kindle</h3>
-          <p data-edit="57">Open <code>/eink</code> in an e-reader’s browser, such as a Kindle Paperwhite, for a high-contrast timeline that runs down the page, eight messages per screen, with big buttons that are easy to tap on e-ink.</p>
-          <ul>
-            <li data-edit="58">Reply from a plain form that works without JavaScript.</li>
-            <li data-edit="59">Day headings and conversation filters.</li>
-            <li data-edit="60">Always black and white, whatever theme you choose.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="mode flip narrow-media" id="mode-lite">
-        <div class="mode-media">
-          <div class="mode-pair">
-            <div class="phone-frame"><a class="shot-frame" href="img/shots/fixed/lite.webp"><img src="img/shots/fixed/lite.webp" width="520" height="1125" loading="lazy" alt="The lite chat list: conversations, newest first."></a></div>
-            <div class="phone-frame"><a class="shot-frame" href="img/shots/fixed/lite-chat.webp"><img src="img/shots/fixed/lite-chat.webp" width="520" height="1125" loading="lazy" alt="A lite chat open on the Public channel, with message bubbles and a box to send from."></a></div>
-          </div>
-        </div>
-        <div>
-          <span class="eyebrow" data-edit="61">Lite page</span>
-          <h3 style="font-size:1.6rem" data-edit="62">Old devices still welcome</h3>
-          <p data-edit="63">Browsers too old for the main page, such as iPads stuck on iOS 9 to 14, are sent to the lite chat page at <code>/lite</code> instead of a blank screen.</p>
-          <ul>
-            <li data-edit="64">Plain HTML: conversations newest first, chat bubbles and delivery status.</li>
-            <li data-edit="65">Send messages without any scripts.</li>
-            <li data-edit="66">A link back to the full page with the timeline.</li>
-          </ul>
+          <h3 style="font-size:1.6rem" data-edit="50">Made for small screens too</h3>
+          <p data-edit="51">Farscape fits your phone and tablet, with the taps and swipes you’d expect. Add it to your home screen and it opens just like an app.</p>
+          <p data-edit="57">It even works on older iPads and on e-readers such as a Kindle, with a simple black-and-white view.</p>
         </div>
       </article>
     </div>
@@ -303,8 +222,8 @@
     <div class="wrap">
       <div class="section-head center">
         <span class="eyebrow" data-edit="67">Themes</span>
-        <h2 data-edit="68">Pick a shape, then a palette</h2>
-        <p class="lead" data-edit="69">In Farscape, Settings → Appearance has two menus. <strong>Theme style</strong> sets the shape and texture, and <strong>Colour scheme</strong> sets the palette. Any style works with any scheme. Click one to try it on this page.</p>
+        <h2 data-edit="68">Find a look you love</h2>
+        <p class="lead" data-edit="69">Pick a style, then a colour scheme. Any style goes with any scheme. Click any of them to try it on this page.</p>
       </div>
       <div class="theme-current">
         <span class="badge" data-look-name>Leaf with Field Notes · Dark</span>
@@ -314,14 +233,13 @@
       <h3 data-edit="70">Colour schemes <span class="muted small">(each in dark and light)</span></h3>
       <div class="swatches" id="schemeGrid" style="margin-bottom:56px"></div>
 
-      <h3 data-edit="71">Theme styles</h3>
+      <h3 data-edit="71">Styles</h3>
       <div class="styles-grid" id="styleGrid"></div>
 
       <div class="callout" style="margin-top:44px">
         <svg aria-hidden="true"><use href="#i-brush"/></svg>
         <div>
-          <p data-edit="72"><strong>Want your own?</strong> The <a href="https://github.com/eastmesh/farscape-theme-tool/releases/latest" rel="noopener">Farscape Theme Tool</a> (Windows and Linux Mint) is a WYSIWYG editor for colours, borders, layout and icons. Themes you save there appear in Farscape’s Theme style and Colour scheme menus.</p>
-          <p class="small muted" data-edit="73">High Contrast is flat with 2px borders and AAA text contrast, and Farscape picks it automatically on first run when your system asks for more contrast.</p>
+          <p data-edit="72"><strong>Want to design your own?</strong> The free <a href="https://github.com/eastmesh/farscape-theme-tool/releases/latest" rel="noopener">Farscape Theme Tool</a> lets you create a look of your own and use it in Farscape.</p>
         </div>
       </div>
     </div>
@@ -332,24 +250,21 @@
     <div class="wrap">
       <div class="section-head center">
         <span class="eyebrow" data-edit="74">Features</span>
-        <h2 data-edit="75">Built for people who listen a lot</h2>
+        <h2 data-edit="75">Little things that make a difference</h2>
       </div>
       <div class="grid grid-3">
-        <div class="card"><h3 data-edit="76"><svg aria-hidden="true"><use href="#i-play"/></svg>Visual playback</h3><p data-edit="77">Jump between messages, or play from 1× to 128×, forwards or in reverse, with a choice of playhead clocks. Follow the live edge or new messages as they arrive.</p></div>
-        <div class="card"><h3 data-edit="78"><svg aria-hidden="true"><use href="#i-layers"/></svg>Track groups</h3><p data-edit="79">Gather channels and conversations under one bar with its own emoji and colour. Double-click a group to fill the timeline with it.</p></div>
-        <div class="card"><h3 data-edit="80"><svg aria-hidden="true"><use href="#i-palette"/></svg>Colours that stay put</h3><p data-edit="81">Every track starts with one of twelve strong colours chosen from its identity, so it looks the same on every device. Each sender gets a distinct colour too.</p></div>
-        <div class="card"><h3 data-edit="82"><svg aria-hidden="true"><use href="#i-bell"/></svg>Per-conversation sounds</h3><p data-edit="83">Give each track an emoji, a colour, a group and its own notification sound: a chime, your own audio file, or silent.</p></div>
-        <div class="card"><h3 data-edit="84"><svg aria-hidden="true"><use href="#i-search"/></svg>Search everything</h3><p data-edit="85">Search messages across every channel and conversation, by channel, by person, or by what was said.</p></div>
-        <div class="card"><h3 data-edit="86"><svg aria-hidden="true"><use href="#i-user"/></svg>Contacts and routes</h3><p data-edit="87">Every contact on the radio with its route and when it was last heard. Nodes the radio heard but didn’t save are kept so you can add them.</p></div>
-        <div class="card"><h3 data-edit="88"><svg aria-hidden="true"><use href="#i-keyboard"/></svg>Keyboard first</h3><p data-edit="89"><kbd>K</kbd> or <kbd>Space</kbd> to play, <kbd>F</kbd> to follow, <kbd>E</kbd> for fullscreen, and every shortcut can be changed.</p></div>
-        <div class="card"><h3 data-edit="90"><svg aria-hidden="true"><use href="#i-devices"/></svg>Profiles</h3><p data-edit="91">Export every browser setting to a file, or save named profiles on the server so every browser in the house can share them.</p></div>
-        <div class="card"><h3 data-edit="92"><svg aria-hidden="true"><use href="#i-settings"/></svg>Easy to install and update</h3><p data-edit="93">Installers for Windows, macOS and Linux start Farscape on their own. On Linux, run the install command again to update; source installs update from Settings → Updates.</p></div>
+        <div class="card"><h3 data-edit="82"><svg aria-hidden="true"><use href="#i-bell"/></svg>Sounds for each chat</h3><p data-edit="83">Choose a different alert for each conversation, or keep some silent.</p></div>
+        <div class="card"><h3 data-edit="84"><svg aria-hidden="true"><use href="#i-search"/></svg>Search everything</h3><p data-edit="85">Find any message by who sent it, where, or what it said.</p></div>
+        <div class="card"><h3 data-edit="80"><svg aria-hidden="true"><use href="#i-palette"/></svg>Colour-coded people</h3><p data-edit="81">Each person and channel gets its own colour, so it’s easy to tell who’s talking.</p></div>
+        <div class="card"><h3 data-edit="86"><svg aria-hidden="true"><use href="#i-user"/></svg>Contacts</h3><p data-edit="87">See everyone your radio knows about and when you last heard from them.</p></div>
+        <div class="card"><h3 data-edit="90"><svg aria-hidden="true"><use href="#i-devices"/></svg>Same setup everywhere</h3><p data-edit="91">Save your settings once and use them on every device in the house.</p></div>
+        <div class="card"><h3 data-edit="92"><svg aria-hidden="true"><use href="#i-check"/></svg>Starts by itself</h3><p data-edit="93">Once installed, Farscape starts when your computer does, so it’s always ready.</p></div>
       </div>
 
       <div class="callout warn" style="margin-top:44px">
         <svg aria-hidden="true"><use href="#i-shield"/></svg>
         <div>
-          <p data-edit="94"><strong>Keep it on networks you trust.</strong> Farscape has no login or TLS: anyone who can reach it can read conversations, transmit and change settings. Don’t expose it to the internet. To keep it to one computer, start it with <code>--bind 127.0.0.1:8876</code>.</p>
+          <p data-edit="94"><strong>Use it on your home network.</strong> Farscape doesn’t have a password, so anyone on the same Wi-Fi can use it. That’s great at home, but avoid running it on public or shared networks.</p>
         </div>
       </div>
     </div>
@@ -360,10 +275,9 @@
     <div class="wrap">
       <div class="card">
         <h2 data-edit="95">Ready to try it?</h2>
-        <p class="lead center" data-edit="96">Downloads for Windows, macOS (Apple Silicon and Intel) and Linux, straight from the latest GitHub release.</p>
+        <p class="lead center" data-edit="96">Farscape is free for Windows, Mac and Linux.</p>
         <div class="btn-row">
           <a class="btn btn-primary btn-lg" href="download.html"><svg aria-hidden="true"><use href="#i-download"/></svg><span data-os-label>Download Farscape</span></a>
-          <a class="btn btn-lg" href="https://github.com/eastmesh/farscape/releases" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Releases on GitHub</a>
         </div>
         <p class="hero-meta" data-release-meta data-edit="97"></p>
       </div>
@@ -377,14 +291,14 @@
   <div class="wrap">
     <div>
       <span class="wordmark" role="img" aria-label="Farscape"></span>
-      <p>A web-based MeshCore companion client and host service. Free software under the <a href="https://github.com/eastmesh/farscape/blob/main/LICENSE" rel="noopener">GPL-3.0-only</a> licence.</p>
+      <p>Read and send your MeshCore radio messages on every screen in the house. Free and open source under the <a href="https://github.com/eastmesh/farscape/blob/main/LICENSE" rel="noopener">GPL-3.0-only</a> licence.</p>
       <p class="small">Based on <a href="https://github.com/sblandford/meshcore-rust-client" rel="noopener">sblandford/meshcore-rust-client</a>. Independent software, compatible with MeshCore radios; not affiliated with or endorsed by the MeshCore project.</p>
     </div>
     <div>
       <h3>Farscape</h3>
       <ul>
         <li><a href="index.html#what">What it is</a></li>
-        <li><a href="index.html#modes">Screenshots</a></li>
+        <li><a href="index.html#modes">See it in action</a></li>
         <li><a href="index.html#themes">Themes</a></li>
         <li><a href="index.html#features">Features</a></li>
       </ul>
@@ -393,7 +307,7 @@
       <h3>Download</h3>
       <ul>
         <li><a href="download.html#windows">Windows</a></li>
-        <li><a href="download.html#macos">macOS</a></li>
+        <li><a href="download.html#macos">Mac</a></li>
         <li><a href="download.html#linux">Linux</a></li>
         <li><a href="https://github.com/eastmesh/farscape/releases" rel="noopener">All releases on GitHub</a></li>
       </ul>

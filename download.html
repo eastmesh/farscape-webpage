@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Download Farscape for Windows, macOS and Linux</title>
-<meta name="description" content="Download Farscape, the web-based MeshCore companion client, for Windows, macOS (Apple Silicon and Intel) and Linux.">
+<title>Download Farscape for Windows, Mac and Linux</title>
+<meta name="description" content="Download Farscape for free on Windows, Mac and Linux, and read your MeshCore radio messages on every screen in the house.">
 <meta name="theme-color" content="#252f29">
 <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="img/brand/app-192.png">
@@ -82,18 +82,18 @@
 <main id="main">
   <section class="dl-hero hero textured">
     <div class="wrap">
-      <span class="eyebrow" data-edit="1">Downloads</span>
-      <h1 data-edit="2">Download Farscape</h1>
-      <p class="lead center" data-edit="3">Install Farscape on the computer your MeshCore radio is attached to. Then open it in a browser on that computer, or on any phone, tablet or computer on the same network.</p>
+      <span class="eyebrow" data-edit="1">Download</span>
+      <h1 data-edit="2">Get Farscape</h1>
+      <p class="lead center" data-edit="3">Install Farscape on the computer your radio is plugged into. Your phones and tablets don’t need anything installed: they just open it in the browser.</p>
       <div class="release-line" id="releaseLine">
         <span class="badge" id="releaseTag">Latest release</span>
-        <span id="releaseDate">Fetching the newest files from GitHub…</span>
-        <a id="releaseNotes" href="https://github.com/eastmesh/farscape/releases" rel="noopener">Release notes</a>
+        <span id="releaseDate">Fetching the newest version…</span>
+        <a id="releaseNotes" href="https://github.com/eastmesh/farscape/releases" rel="noopener">What’s new</a>
       </div>
       <div class="recommended" id="recommended">
         <a class="btn btn-primary btn-lg" id="recommendedBtn" href="https://github.com/eastmesh/farscape/releases" rel="noopener">
           <svg aria-hidden="true"><use href="#i-download"/></svg>
-          <span class="btn-text"><span id="recommendedTitle">Choose your platform below</span><small id="recommendedSub">or browse every release on GitHub</small></span>
+          <span class="btn-text"><span id="recommendedTitle">Choose your computer below</span><small id="recommendedSub">or see every version on GitHub</small></span>
         </a>
       </div>
       <p class="status-line" id="dlStatus" role="status"></p>
@@ -102,126 +102,137 @@
 
   <section style="padding-top:24px">
     <div class="wrap">
+      <div class="callout" style="margin-bottom:36px" id="mobileNote" hidden>
+        <svg aria-hidden="true"><use href="#i-info"/></svg>
+        <div><p data-edit="28"><strong>On a phone or tablet?</strong> There’s nothing to install here. Install Farscape on the computer your radio is plugged into, then open it in this browser. On iPhone and iPad, tap Share → <strong>Add to Home Screen</strong> to keep it handy.</p></div>
+      </div>
+
       <div class="platforms">
         <article class="card platform" id="windows" data-platform="windows">
           <div class="platform-head"><svg aria-hidden="true"><use href="#i-windows"/></svg><h2 data-edit="4">Windows</h2><span class="badge you" hidden>Your system</span></div>
-          <p class="note" data-edit="5">64-bit Windows on Intel and AMD processors (x86_64).</p>
+          <p class="note" data-edit="5">For most Windows 10 and 11 PCs.</p>
           <div class="files" data-files></div>
           <details open>
             <summary data-edit="6">How to install it</summary>
             <ol>
-              <li data-edit="7">Download the <code>.zip</code> above, right-click it and choose <strong>Extract All</strong>.</li>
-              <li data-edit="8">In the extracted folder, right-click <code>install.ps1</code> and choose <strong>Run with PowerShell</strong>.</li>
-              <li data-edit="9">Open <a href="http://127.0.0.1:8876/">http://127.0.0.1:8876/</a> in your browser. Farscape starts by itself each time you sign in.</li>
+              <li data-edit="7">Download the file above, right-click it and choose <strong>Extract All</strong>.</li>
+              <li data-edit="8">In the new folder, right-click <strong>install.ps1</strong> and choose <strong>Run with PowerShell</strong>.</li>
+              <li data-edit="9">Done. Farscape now starts by itself whenever you sign in. See <a href="#after">After installing</a> to open it.</li>
             </ol>
-            <p class="small" data-edit="10">To remove it, run <code>uninstall.ps1</code>; your messages and settings are kept. See the <code>INSTALL.txt</code> in the archive.</p>
           </details>
         </article>
 
         <article class="card platform" id="macos" data-platform="macos">
-          <div class="platform-head"><svg aria-hidden="true"><use href="#i-apple"/></svg><h2 data-edit="11">macOS</h2><span class="badge you" hidden>Your system</span></div>
-          <p class="note" data-edit="12">Apple Silicon (M1 and later) and Intel Macs. Not sure which you have? Apple menu → <strong>About This Mac</strong>: “Chip” means Apple Silicon, “Processor” means Intel.</p>
+          <div class="platform-head"><svg aria-hidden="true"><use href="#i-apple"/></svg><h2 data-edit="11">Mac</h2><span class="badge you" hidden>Your system</span></div>
+          <p class="note" data-edit="12">For newer Macs (M1 and later) and older Intel Macs. Not sure which? Apple menu → <strong>About This Mac</strong>: if it says “Chip”, pick Apple Silicon.</p>
           <div class="files" data-files></div>
           <details open>
             <summary data-edit="13">How to install it</summary>
             <ol>
-              <li data-edit="14">Download the file for your Mac and double-click it to unpack.</li>
-              <li data-edit="15">Open <strong>Terminal</strong>, go to the unpacked folder (type <code>cd&nbsp;</code> and drag the folder in), then run <code>./install.sh</code>.</li>
-              <li data-edit="16">If macOS blocks it because it isn’t notarised, check the download against <code>SHA256SUMS.txt</code>, then allow it in <strong>System Settings → Privacy &amp; Security</strong>.</li>
-              <li data-edit="17">Open <a href="http://127.0.0.1:8876/">http://127.0.0.1:8876/</a> in your browser. Farscape starts by itself each time you log in.</li>
+              <li data-edit="14">Download the file for your Mac and double-click it to open it.</li>
+              <li data-edit="15">Open the <strong>Terminal</strong> app, type <code>cd&nbsp;</code> (with a space), drag the new folder into the window and press Return. Then type <code>./install.sh</code> and press Return.</li>
+              <li data-edit="16">If your Mac says it can’t open Farscape, go to <strong>System Settings → Privacy &amp; Security</strong> and choose <strong>Open Anyway</strong>.</li>
+              <li data-edit="17">Done. Farscape now starts by itself whenever you log in. See <a href="#after">After installing</a> to open it.</li>
             </ol>
-            <p class="small" data-edit="18">To remove it, run <code>./uninstall.sh</code>; your messages and settings are kept.</p>
           </details>
         </article>
 
         <article class="card platform" id="linux" data-platform="linux">
           <div class="platform-head"><svg aria-hidden="true"><use href="#i-linux"/></svg><h2 data-edit="19">Linux</h2><span class="badge you" hidden>Your system</span></div>
-          <p class="note" data-edit="20">64-bit x86_64 on Debian, Ubuntu, Linux Mint and related distributions.</p>
+          <p class="note" data-edit="20">For Ubuntu, Linux Mint, Debian and similar.</p>
           <div class="files" data-files></div>
           <details open>
-            <summary data-edit="21">Install with one command (recommended)</summary>
-            <p class="small" style="margin-top:10px" data-edit="22">Run as your normal user, not with <code>sudo</code>. It downloads the newest release, checks it, and sets Farscape up to start at boot. No Rust or build tools needed.</p>
+            <summary data-edit="21">How to install it</summary>
+            <p class="small" style="margin-top:10px" data-edit="22">Open a terminal and paste this line. It installs Farscape and sets it to start by itself. Run it again any time to update.</p>
 <pre><code>curl -fsSL https://raw.githubusercontent.com/eastmesh/farscape/main/scripts/install-binary.sh | bash</code></pre>
-            <p class="small" data-edit="23">Run it again to update. To keep Farscape to this computer, put <code>FARSCAPE_BIND=127.0.0.1:8876</code> in front of <code>bash</code>. See the <a href="https://github.com/eastmesh/farscape/blob/main/INSTALL.md" rel="noopener">install guide</a>.</p>
-          </details>
-          <details>
-            <summary data-edit="24">Run the downloaded archive</summary>
-            <ol>
-              <li data-edit="25">Unpack it: <code>tar xzf meshcore-rust-client-*-linux-x86_64.tar.gz</code></li>
-              <li data-edit="26">From the unpacked folder, run <code>./meshcore-rust-client --web 127.0.0.1:8876</code>. It runs until you close it.</li>
-              <li data-edit="27">Open <a href="http://127.0.0.1:8876/">http://127.0.0.1:8876/</a> in your browser.</li>
-            </ol>
           </details>
         </article>
-      </div>
-
-      <div class="callout" style="margin-top:36px" id="mobileNote" hidden>
-        <svg aria-hidden="true"><use href="#i-info"/></svg>
-        <div><p data-edit="28"><strong>On a phone or tablet?</strong> There’s nothing to install on it. Install Farscape on the computer your radio is attached to, then open that computer’s address, such as <code>http://192.168.1.20:8876/</code>, in your browser here. On iPhone and iPad, Share → <strong>Add to Home Screen</strong> opens it like an app.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="section-alt">
+  <section class="section-alt" id="after">
     <div class="wrap">
-      <div class="grid grid-2">
-        <div>
-          <h2 data-edit="29">After installing</h2>
-          <ol>
-            <li data-edit="30">Open <code>http://127.0.0.1:8876/</code> on the computer running Farscape.</li>
-            <li data-edit="31">Go to <strong>Settings → Connection</strong> and choose your radio: USB serial, Bluetooth LE or TCP.</li>
-            <li data-edit="32">On other devices on your network, open <code>http://&lt;that computer’s IP&gt;:8876/</code>. Linux installs allow this by default; the Windows and macOS installers keep Farscape to the computer it runs on.</li>
-            <li data-edit="33">Pick a look under <strong>Settings → Appearance</strong>. Liked one here? It’s the same menus.</li>
-          </ol>
-          <div class="callout warn">
-            <svg aria-hidden="true"><use href="#i-shield"/></svg>
-            <div><p data-edit="34">Farscape has no login or TLS. Anyone who can reach it can read and send messages and change settings, so keep it on networks you trust and never expose it to the internet. To keep it to one computer, start it with <code>--bind 127.0.0.1:8876</code>.</p></div>
-          </div>
+      <div class="section-head center">
+        <h2 data-edit="29">After installing</h2>
+      </div>
+      <div class="grid grid-3 how">
+        <div class="card">
+          <h3 data-edit="42">Open Farscape</h3>
+          <p data-edit="30">On the computer it’s installed on, go to <a href="http://127.0.0.1:8876/">127.0.0.1:8876</a> in your browser. Bookmark it for next time.</p>
         </div>
-        <div>
-          <h2 data-edit="35">Check your download</h2>
-          <p data-edit="36">Each release includes <a id="sumsLink" href="https://github.com/eastmesh/farscape/releases" rel="noopener"><code>SHA256SUMS.txt</code></a>. Compare its line for your file with:</p>
-<pre><code><span class="muted"># Windows (PowerShell)</span>
-Get-FileHash .\meshcore-rust-client-*.zip -Algorithm SHA256
-<span class="muted"># macOS</span>
-shasum -a 256 meshcore-rust-client-*.tar.gz
-<span class="muted"># Linux</span>
-sha256sum -c SHA256SUMS.txt --ignore-missing</code></pre>
-          <h2 style="margin-top:36px" data-edit="37">Build from source</h2>
-          <p data-edit="38">With <a href="https://rustup.rs/" rel="noopener">Rust</a> installed:</p>
-<pre><code>git clone https://github.com/eastmesh/farscape.git
-cd farscape
-cargo run --locked --release</code></pre>
-          <p class="small" data-edit="39">On Linux, <code>./scripts/install.sh</code> in the clone builds and installs it as a service, with updates from Settings → Updates.</p>
+        <div class="card">
+          <h3 data-edit="43">Connect your radio</h3>
+          <p data-edit="31">Go to <strong>Settings → Connection</strong> and choose how your radio is connected: USB cable or Bluetooth.</p>
         </div>
+        <div class="card">
+          <h3 data-edit="44">Add your other screens</h3>
+          <p data-edit="32">On Linux, your phones and tablets can open Farscape using the computer’s network address, such as <code>192.168.1.20:8876</code>. On Windows and Mac, Farscape stays on that one computer unless you change it.</p>
+        </div>
+      </div>
+      <div class="callout warn" style="margin-top:36px">
+        <svg aria-hidden="true"><use href="#i-shield"/></svg>
+        <div><p data-edit="34"><strong>Use it on your home network.</strong> Farscape doesn’t have a password, so anyone on the same Wi-Fi can read and send messages. Avoid running it on public or shared networks.</p></div>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <div class="grid grid-2">
-        <div class="card">
-          <h2 style="font-size:1.5rem" data-edit="40">All files in this release</h2>
-          <div class="table-wrap">
-            <table class="list-table">
-              <thead><tr><th>File</th><th>Size</th></tr></thead>
-              <tbody id="allFiles"><tr><td colspan="2" class="muted">Loading…</td></tr></tbody>
-            </table>
+      <details class="advanced">
+        <summary data-edit="45">For advanced users: other downloads, checking files and building it yourself</summary>
+
+        <div class="grid grid-2" style="margin-top:28px">
+          <div>
+            <h3 data-edit="46">Uninstalling</h3>
+            <p data-edit="10">On Windows, run <code>uninstall.ps1</code> from the folder you extracted. On a Mac, run <code>./uninstall.sh</code>. Your messages and settings are kept.</p>
+
+            <h3 data-edit="24">Run without installing (Linux)</h3>
+            <ol>
+              <li data-edit="25">Unpack it: <code>tar xzf meshcore-rust-client-*-linux-x86_64.tar.gz</code></li>
+              <li data-edit="26">From the unpacked folder, run <code>./meshcore-rust-client --web 127.0.0.1:8876</code>. It runs until you close it.</li>
+            </ol>
+            <p class="small" data-edit="23">The one-line installer opens Farscape to your network. To keep it to this computer only, put <code>FARSCAPE_BIND=127.0.0.1:8876</code> in front of <code>bash</code>, or start Farscape with <code>--bind 127.0.0.1:8876</code>. See the <a href="https://github.com/eastmesh/farscape/blob/main/INSTALL.md" rel="noopener">install guide</a> for more.</p>
+
+            <h3 data-edit="35">Check your download</h3>
+            <p data-edit="36">Each release includes <a id="sumsLink" href="https://github.com/eastmesh/farscape/releases" rel="noopener"><code>SHA256SUMS.txt</code></a>. Compare its line for your file with:</p>
+<pre><code><span class="muted"># Windows (PowerShell)</span>
+Get-FileHash .\meshcore-rust-client-*.zip -Algorithm SHA256
+<span class="muted"># macOS</span>
+shasum -a 256 meshcore-rust-client-*.tar.gz
+<span class="muted"># Linux</span>
+sha256sum -c SHA256SUMS.txt --ignore-missing</code></pre>
+
+            <h3 data-edit="37">Build from source</h3>
+            <p data-edit="38">With <a href="https://rustup.rs/" rel="noopener">Rust</a> installed:</p>
+<pre><code>git clone https://github.com/eastmesh/farscape.git
+cd farscape
+cargo run --locked --release</code></pre>
+            <p class="small" data-edit="39">On Linux, <code>./scripts/install.sh</code> in the clone builds and installs it as a service, with updates from Settings → Updates.</p>
+          </div>
+          <div>
+            <div class="card">
+              <h3 data-edit="40">All files in this release</h3>
+              <div class="table-wrap">
+                <table class="list-table">
+                  <thead><tr><th>File</th><th>Size</th></tr></thead>
+                  <tbody id="allFiles"><tr><td colspan="2" class="muted">Loading…</td></tr></tbody>
+                </table>
+              </div>
+            </div>
+            <div class="card" style="margin-top:22px">
+              <h3 data-edit="41">On GitHub</h3>
+              <ul class="releases-list" id="releaseHistory">
+                <li class="muted">Loading…</li>
+              </ul>
+              <div class="btn-row" style="margin-top:20px">
+                <a class="btn" href="https://github.com/eastmesh/farscape/releases" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>All releases</a>
+                <a class="btn" href="https://github.com/eastmesh/farscape" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>Source code</a>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="card">
-          <h2 style="font-size:1.5rem" data-edit="41">On GitHub</h2>
-          <ul class="releases-list" id="releaseHistory">
-            <li class="muted">Loading…</li>
-          </ul>
-          <div class="btn-row" style="margin-top:20px">
-            <a class="btn" href="https://github.com/eastmesh/farscape/releases" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>All releases</a>
-            <a class="btn" href="https://github.com/eastmesh/farscape" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>Source code</a>
-            <a class="btn" href="https://github.com/eastmesh/farscape-theme-tool/releases/latest" rel="noopener"><svg aria-hidden="true"><use href="#i-brush"/></svg>Theme Tool</a>
-          </div>
-        </div>
-      </div>
+      </details>
     </div>
   </section>
 </main>
@@ -231,14 +242,14 @@ cargo run --locked --release</code></pre>
   <div class="wrap">
     <div>
       <span class="wordmark" role="img" aria-label="Farscape"></span>
-      <p>A web-based MeshCore companion client and host service. Free software under the <a href="https://github.com/eastmesh/farscape/blob/main/LICENSE" rel="noopener">GPL-3.0-only</a> licence.</p>
+      <p>Read and send your MeshCore radio messages on every screen in the house. Free and open source under the <a href="https://github.com/eastmesh/farscape/blob/main/LICENSE" rel="noopener">GPL-3.0-only</a> licence.</p>
       <p class="small">Based on <a href="https://github.com/sblandford/meshcore-rust-client" rel="noopener">sblandford/meshcore-rust-client</a>. Independent software, compatible with MeshCore radios; not affiliated with or endorsed by the MeshCore project.</p>
     </div>
     <div>
       <h3>Farscape</h3>
       <ul>
         <li><a href="index.html#what">What it is</a></li>
-        <li><a href="index.html#modes">Screenshots</a></li>
+        <li><a href="index.html#modes">See it in action</a></li>
         <li><a href="index.html#themes">Themes</a></li>
         <li><a href="index.html#features">Features</a></li>
       </ul>
@@ -247,7 +258,7 @@ cargo run --locked --release</code></pre>
       <h3>Download</h3>
       <ul>
         <li><a href="download.html#windows">Windows</a></li>
-        <li><a href="download.html#macos">macOS</a></li>
+        <li><a href="download.html#macos">Mac</a></li>
         <li><a href="download.html#linux">Linux</a></li>
         <li><a href="https://github.com/eastmesh/farscape/releases" rel="noopener">All releases on GitHub</a></li>
       </ul>
