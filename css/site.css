@@ -142,8 +142,12 @@ html:not([data-js]) .themebar { display: none; }
 .nav a.btn-primary, .nav a.btn-primary:hover, .nav a.btn-primary[aria-current] { color: var(--on-accent); background: var(--accent); }
 .nav .gh { display: inline-flex; align-items: center; gap: 6px; }
 .nav .gh svg { width: 18px; height: 18px; }
-@media (max-width: 820px) { .nav a.hide-sm { display: none; } }
-@media (max-width: 480px) { .nav .gh span { display: none; } .wordmark { width: 130px; } .site-header .wrap { gap: 8px; } }
+@media (max-width: 880px) { .nav a.hide-sm { display: none; } }
+.nav .online svg { width: 18px; height: 18px; }
+@media (max-width: 1000px) { .nav .online span { display: none; } .nav .online { padding: 8px 10px; } }
+@media (max-width: 600px) { .nav .gh span { display: none; } }
+@media (max-width: 360px) { .site-header .wordmark { width: 100px; } .nav { gap: 0; } }
+@media (max-width: 480px) { .nav a { padding: 8px; } .nav .btn { margin-left: 2px; padding: 8px 12px; } .wordmark { width: 130px; } .site-header .wrap { gap: 8px; } }
 
 /* Style-specific headers, after Farscape's own. */
 [data-style="mixer"] .site-header {
