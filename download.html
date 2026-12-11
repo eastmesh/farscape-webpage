@@ -22,6 +22,7 @@
   <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
   <symbol id="i-shuffle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
   <symbol id="i-reset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
   <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></symbol>
@@ -57,16 +58,6 @@
 <!-- partial:top -->
 <a class="skip" href="#main">Skip to content</a>
 <div class="site-top">
-  <div class="themebar" role="region" aria-label="Preview Farscape’s themes">
-    <div class="wrap">
-      <span class="themebar-title"><svg aria-hidden="true"><use href="#i-palette"/></svg><span>Try Farscape’s looks<span class="long">: the whole site changes to match</span></span></span>
-      <label><span>Theme style</span> <select id="pickStyle" aria-label="Theme style"></select></label>
-      <label><span>Colour scheme</span> <select id="pickScheme" aria-label="Colour scheme"></select></label>
-      <button type="button" id="toggleBrightness" class="icon-only" aria-label="Switch between dark and light"><svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
-      <button type="button" id="shuffleTheme" title="A random style and scheme"><svg aria-hidden="true"><use href="#i-shuffle"/></svg><span class="lbl">Surprise me</span></button>
-      <button type="button" id="resetTheme" class="icon-only" title="Back to the default look" aria-label="Back to the default look"><svg aria-hidden="true"><use href="#i-reset"/></svg></button>
-    </div>
-  </div>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html" aria-label="Farscape home"><span class="wordmark" role="img" aria-label="Farscape"></span></a>
@@ -76,11 +67,27 @@
         <a class="hide-sm" href="index.html#features">Features</a>
         <a class="hide-sm" href="index.html#modes">Screenshots</a>
         <a class="gh" href="https://github.com/eastmesh/farscape" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-haspopup="dialog" aria-expanded="false" aria-controls="themePanel" title="Try Farscape’s looks"><svg aria-hidden="true"><use href="#i-palette"/></svg><span>Theme</span></button>
         <a class="btn online" href="https://fsapp.eastmesh.au/" rel="noopener" title="Open the hosted version of Farscape at fsapp.eastmesh.au" aria-label="Use Farscape online"><svg aria-hidden="true"><use href="#i-cloud"/></svg><span>Use online</span></a>
         <a class="btn btn-primary" href="download.html">Download</a>
       </nav>
     </div>
   </header>
+  <div class="theme-panel" id="themePanel" role="dialog" aria-labelledby="themePanelTitle" hidden>
+    <div class="theme-panel-head">
+      <h2 id="themePanelTitle"><svg aria-hidden="true"><use href="#i-palette"/></svg>Try Farscape’s looks</h2>
+      <button type="button" class="icon-only" id="themeClose" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <p class="theme-panel-note">The whole site changes to match, screenshots included.</p>
+    <label class="theme-field"><span>Theme style</span> <select id="pickStyle"></select></label>
+    <div class="theme-field"><label for="pickScheme">Colour scheme</label>
+      <span class="theme-scheme-row"><select id="pickScheme"></select><button type="button" id="toggleBrightness" class="icon-only" aria-label="Switch between dark and light"><svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg></button></span>
+    </div>
+    <div class="theme-panel-actions">
+      <button type="button" id="shuffleTheme" title="A random style and scheme"><svg aria-hidden="true"><use href="#i-shuffle"/></svg><span>Surprise me</span></button>
+      <button type="button" id="resetTheme" title="Back to the default look"><svg aria-hidden="true"><use href="#i-reset"/></svg><span>Default look</span></button>
+    </div>
+  </div>
 </div>
 <!-- /partial:top -->
 

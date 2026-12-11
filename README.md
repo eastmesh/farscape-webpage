@@ -18,7 +18,8 @@ GitHub Pages, Netlify, Cloudflare Pages or a plain web server.
 
 ## Theme preview
 
-The bar at the top of every page has Farscape's own **Theme style** and **Colour scheme** menus (11 styles × 20 schemes).
+The **Theme** button in the header of every page opens a small panel with Farscape's own **Theme style** and **Colour
+scheme** menus (11 styles × 20 schemes).
 Choosing one re-themes the whole site, and the screenshots switch to the real app in that look. The choice is
 remembered across pages, and `?style=capsule&scheme=tidepool-dark` links share a look. Like Farscape, the site starts
 on **Leaf** with **Field Notes · Dark** (High Contrast when the system asks for more contrast).
@@ -45,7 +46,7 @@ releases, to offer only those.
 
 ## Editing
 
-The theme bar, header, footer and icons are shared by both pages. Edit them in `partials/`, then run:
+The header (with its theme panel), footer and icons are shared by both pages. Edit them in `partials/`, then run:
 
 ```sh
 python3 tools/sync-partials.py

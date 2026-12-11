@@ -67,7 +67,7 @@
 
   var STORAGE_KEY = 'farscape-site-appearance';
   var root = document.documentElement;
-  root.setAttribute('data-js', '');  // the theme bar only shows when this script runs
+  root.setAttribute('data-js', '');  // the Theme button and panel only show when this script runs
 
   function hexToRgb(hex) {
     var h = hex.replace('#', '');
@@ -166,7 +166,7 @@
     }
   };
 
-  // Wire up the pickers in the theme bar once the page is parsed.
+  // Wire up the pickers in the theme panel once the page is parsed.
   function initBar() {
     var styleSel = document.getElementById('pickStyle'), schemeSel = document.getElementById('pickScheme');
     if (!styleSel || !schemeSel) return;
@@ -208,11 +208,49 @@
     });
     document.addEventListener('farscape:theme', sync);
     sync();
+    initPanel();
     // Keep other open tabs of the site in step.
     window.addEventListener('storage', function (e) {
       if (e.key !== STORAGE_KEY || !e.newValue) return;
       try { var n = JSON.parse(e.newValue); apply(n.style, n.scheme, { save: false }); } catch (err) { /* ignore */ }
     });
   }
+  // The theme panel pops out from the header's Theme button. It's a non-modal dialog: Escape, the close
+  // button, the Theme button again, or a click or Tab outside it closes it. (No <dialog>: Safari 15.0.)
+  function initPanel() {
+    var toggle = document.getElementById('themeToggle'), panel = document.getElementById('themePanel');
+    if (!toggle || !panel) return;
+    var opener = toggle;
+    function isOpen() { return !panel.hasAttribute('hidden'); }
+    function open(from) {
+      opener = from || toggle;
+      panel.removeAttribute('hidden');
+      toggle.setAttribute('aria-expanded', 'true');
+      var first = document.getElementById('pickStyle');
+      if (first) first.focus();
+    }
+    function close(returnFocus) {
+      if (!isOpen()) return;
+      panel.setAttribute('hidden', '');
+      toggle.setAttribute('aria-expanded', 'false');
+      if (returnFocus && opener && opener.focus) opener.focus();
+    }
+    toggle.addEventListener('click', function () { if (isOpen()) close(true); else open(toggle); });
+    var closeBtn = document.getElementById('themeClose');
+    if (closeBtn) closeBtn.addEventListener('click', function () { close(true); });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-open-theme]'), function (b) {
+      b.addEventListener('click', function (e) { e.preventDefault(); open(b); });
+    });
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 'Escape' || e.key === 'Esc') && isOpen()) { e.preventDefault(); close(true); }
+    });
+    function outside(target) {
+      return !panel.contains(target) && !toggle.contains(target) && !(target.closest && target.closest('[data-open-theme]'));
+    }
+    document.addEventListener('mousedown', function (e) { if (isOpen() && outside(e.target)) close(false); });
+    document.addEventListener('touchstart', function (e) { if (isOpen() && outside(e.target)) close(false); }, { passive: true });
+    document.addEventListener('focusin', function (e) { if (isOpen() && outside(e.target)) close(false); });
+  }
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initBar); else initBar();
 })();
