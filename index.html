@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Farscape: your MeshCore radio on every screen</title>
-<meta name="description" content="Farscape lets you read and send your MeshCore radio messages from any phone, tablet or computer in the house. Free for Windows, Mac and Linux.">
+<meta name="description" content="Farscape lets you read and send your MeshCore radio messages from any phone, tablet or computer. Use it online, install it at home on Windows, Mac or Linux, or put it on the radio with Farscape Firmware.">
 <meta name="theme-color" content="#252f29">
 <meta property="og:title" content="Farscape: your MeshCore radio on every screen">
-<meta property="og:description" content="Read and send your MeshCore messages from any phone, tablet or computer in the house.">
+<meta property="og:description" content="Read and send your MeshCore messages from any phone, tablet or computer: online, installed at home, or built into the radio.">
 <meta property="og:image" content="img/og.png">
 <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="img/brand/app-192.png">
@@ -51,6 +51,9 @@
   <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
   <symbol id="i-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="m7 9 3 3-3 3M12.5 15h4.5"/></symbol>
   <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18.5h10.5a4 4 0 0 0 .6-8A6 6 0 0 0 6.6 9.1 4.7 4.7 0 0 0 7 18.5z"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".5"/><path d="M9.5 2.5V6M14.5 2.5V6M9.5 18v3.5M14.5 18v3.5M2.5 9.5H6M2.5 14.5H6M18 9.5h3.5M18 14.5h3.5"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v11.5h14V9"/><path d="M10 20.5v-6h4v6"/></symbol>
 </svg>
 <!-- /partial:icons -->
 <!-- partial:top -->
@@ -71,6 +74,7 @@
       <a class="brand" href="index.html" aria-label="Farscape home"><span class="wordmark" role="img" aria-label="Farscape"></span></a>
       <nav class="nav" aria-label="Main">
         <a class="hide-sm" href="index.html#what">What it is</a>
+        <a class="hide-sm" href="index.html#ways">Ways to use it</a>
         <a class="hide-sm" href="index.html#features">Features</a>
         <a class="hide-sm" href="index.html#modes">Screenshots</a>
         <a class="gh" href="https://github.com/eastmesh/farscape" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a>
@@ -89,12 +93,12 @@
       <div class="hero-copy">
         <span class="eyebrow">For MeshCore radios</span>
         <h1>Your mesh radio, <span class="accent">on every screen.</span></h1>
-        <p class="lead">Farscape lets you read and send your MeshCore messages from any phone, tablet or computer in the house. Plug your radio into one computer, and every screen at home can join in.</p>
+        <p class="lead">Farscape lets you read and send your MeshCore messages from any phone, tablet or computer. Use it online with nothing to install, run it on a computer at home so every screen in the house can join in, or put it right on the radio.</p>
         <div class="btn-row">
           <a class="btn btn-primary btn-lg" href="download.html" id="heroDownload"><svg aria-hidden="true"><use href="#i-download"/></svg><span class="btn-text"><span data-os-label>Download Farscape</span><small data-release-label>Windows, macOS and Linux</small></span></a>
-          <a class="btn btn-lg" href="#modes">See it in action</a>
+          <a class="btn btn-lg" href="https://fsapp.eastmesh.au/" rel="noopener"><svg aria-hidden="true"><use href="#i-cloud"/></svg><span class="btn-text"><span>Use it online</span><small>fsapp.eastmesh.au</small></span></a>
         </div>
-        <p class="hero-meta">Free, and works with radios connected by USB or Bluetooth.</p>
+        <p class="hero-meta">Free and open source. Or run Farscape on the radio itself with <a href="#way-firmware">Farscape Firmware</a>. <a href="#ways">Compare all three</a>.</p>
       </div>
       <figure class="shot">
         <a class="shot-frame" data-shot-link="timeline" href="img/shots/timeline/leaf--field-dark.webp">
@@ -131,27 +135,88 @@
           <p>Lots of looks to choose from, plus your own colours and sounds for each conversation.</p>
         </div>
       </div>
+    </div>
+  </section>
 
-      <h2 style="margin-top:72px" class="center">Up and running in three steps</h2>
-      <div class="grid grid-3 how" style="margin-top:40px">
-        <div class="card">
-          <h3>Install it</h3>
-          <p>Download Farscape onto the computer your radio is plugged into. It works on Windows, Mac and Linux.</p>
-        </div>
-        <div class="card">
-          <h3>Connect your radio</h3>
-          <p>Open Farscape, go to Settings and choose how your radio is connected: USB cable or Bluetooth.</p>
-        </div>
-        <div class="card">
-          <h3>Open it anywhere at home</h3>
-          <p>On your phone or tablet, open Farscape in the browser and add it to your home screen, just like an app.</p>
-        </div>
+  <!-- Ways to use it -->
+  <section id="ways" class="ways">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Ways to use it</span>
+        <h2>Three ways to run Farscape</h2>
+        <p class="lead">Farscape comes in three parts that fit together. Pick the one that suits you, or mix them: they all work with the same MeshCore mesh.</p>
       </div>
+      <div class="grid grid-3">
+        <article class="card way" id="way-online">
+          <div class="icon"><svg aria-hidden="true"><use href="#i-cloud"/></svg></div>
+          <span class="eyebrow">Hosted</span>
+          <h3>Use it online</h3>
+          <p>Open <a href="https://fsapp.eastmesh.au/" rel="noopener">fsapp.eastmesh.au</a> and connect your radio straight to your browser by USB cable or Bluetooth. There’s nothing to install, and your messages, contacts and settings stay in your own browser, never on the server.</p>
+          <p class="good-for"><strong>Good for:</strong> trying Farscape, or using it on one computer or Android phone.</p>
+          <ol>
+            <li>Open fsapp.eastmesh.au in Chrome or Edge.</li>
+            <li>Choose USB or Bluetooth and pick your radio.</li>
+            <li>That’s it. A USB radio reconnects by itself next time.</li>
+          </ol>
+          <p class="needs">Needs Chrome, Edge or another Chromium browser: on a computer (USB or Bluetooth) or Android (Bluetooth). Safari, Firefox, iPhone and iPad can’t connect to a radio.</p>
+          <div class="btn-row"><a class="btn btn-primary" href="https://fsapp.eastmesh.au/" rel="noopener"><svg aria-hidden="true"><use href="#i-cloud"/></svg>Open Farscape online</a></div>
+        </article>
+
+        <article class="card way" id="way-home">
+          <div class="icon"><svg aria-hidden="true"><use href="#i-home"/></svg></div>
+          <span class="eyebrow">Self-hosted</span>
+          <h3>Install it at home</h3>
+          <p>Install Farscape on the computer your radio is connected to. That computer looks after the radio, and every phone, tablet, laptop and e-reader on your network opens Farscape in its browser, all sharing the same messages.</p>
+          <p class="good-for"><strong>Good for:</strong> the whole household, and reaching your radio from anywhere on your network.</p>
+          <ol>
+            <li>Download Farscape for Windows, Mac or Linux.</li>
+            <li>In Settings, connect your radio by USB, Bluetooth or over the network.</li>
+            <li>Open it from any browser on your network, and add it to your home screen.</li>
+          </ol>
+          <p class="needs">Needs a computer that stays on near the radio. Then any browser can use it, including Safari, iPhone, iPad and Kindle.</p>
+          <div class="btn-row"><a class="btn btn-primary" href="download.html"><svg aria-hidden="true"><use href="#i-download"/></svg>Download Farscape</a></div>
+        </article>
+
+        <article class="card way" id="way-firmware">
+          <div class="icon"><svg aria-hidden="true"><use href="#i-chip"/></svg></div>
+          <span class="eyebrow">Firmware</span>
+          <h3>Put it on the radio</h3>
+          <p>Flash Farscape Firmware onto an ESP32 radio and the radio joins your Wi-Fi and serves its own chat page, with Chat, a Timeline and an e-reader page. No computer or app needs to stay on, and MeshCore apps can still connect over Wi-Fi.</p>
+          <p class="good-for"><strong>Good for:</strong> a radio that looks after itself, with no computer left running.</p>
+          <ol>
+            <li>Flash the build for your board over USB.</li>
+            <li>Join the radio’s <code>Farscape-XXXX</code> Wi-Fi and enter your home Wi-Fi details.</li>
+            <li>Open the radio’s address in any browser and sign in.</li>
+          </ol>
+          <p class="needs">Needs an ESP32 radio: <a href="https://github.com/eastmesh/farscape-firmware/blob/main/docs/companion-web.md#supported-boards" rel="noopener">47 boards</a> from Heltec, LilyGo, Seeed, RAK, Elecrow and others. nRF52 and RP2040 radios have no Wi-Fi. Early days: the builds are still being tested on real hardware.</p>
+          <div class="btn-row"><a class="btn btn-primary" href="https://github.com/eastmesh/farscape-firmware/releases/latest" rel="noopener"><svg aria-hidden="true"><use href="#i-chip"/></svg>Get the firmware</a></div>
+        </article>
+      </div>
+
+      <h2 class="center" style="margin-top:72px">Which one is right for me?</h2>
+      <div class="card compare table-wrap" style="margin-top:32px">
+        <table class="list-table">
+          <thead>
+            <tr><th scope="col"><span class="visually-hidden">Question</span></th><th scope="col">Online</th><th scope="col">At home</th><th scope="col">On the radio</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">What you install</th><td>Nothing</td><td>Farscape, on one computer</td><td>Firmware, on the radio</td></tr>
+            <tr><th scope="row">The radio connects to</th><td>Your browser, by USB or Bluetooth</td><td>That computer, by USB, Bluetooth or network</td><td>Your Wi-Fi, by itself</td></tr>
+            <tr><th scope="row">Use it from</th><td>That browser: Chrome or Edge on a computer, Chrome on Android</td><td>Any browser on your network</td><td>Any browser on your network</td></tr>
+            <tr><th scope="row">Shared by every device</th><td>No, each browser keeps its own</td><td>Yes</td><td>Yes</td></tr>
+            <tr><th scope="row">A computer left on</th><td>Only while you use it</td><td>Yes</td><td>No</td></tr>
+            <tr><th scope="row">Messages are kept</th><td>In your browser</td><td>On that computer</td><td>On the radio, and in each browser</td></tr>
+            <tr><th scope="row">Farscape’s features</th><td>All of them</td><td>All of them</td><td>Chat, Timeline and the e-reader page, in a lighter version</td></tr>
+            <tr><th scope="row">Radios</th><td>Any MeshCore companion radio</td><td>Any MeshCore companion radio</td><td>ESP32 radios with Wi-Fi</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="center muted small" style="margin-top:18px;max-width:720px">They work together too: a radio running Farscape Firmware still speaks MeshCore over Wi-Fi, so Farscape at home can connect to it over your network.</p>
     </div>
   </section>
 
   <!-- Features -->
-  <section id="features" class="features">
+  <section id="features" class="features section-alt">
     <div class="wrap">
       <div class="section-head center">
         <span class="eyebrow">Features</span>
@@ -163,25 +228,25 @@
         <div class="card"><h3><svg aria-hidden="true"><use href="#i-palette"/></svg>Colour-coded people</h3><p>Each person and channel gets its own colour, so it’s easy to tell who’s talking.</p></div>
         <div class="card"><h3><svg aria-hidden="true"><use href="#i-user"/></svg>Contacts</h3><p>See everyone your radio knows about and when you last heard from them.</p></div>
         <div class="card"><h3><svg aria-hidden="true"><use href="#i-devices"/></svg>Same setup everywhere</h3><p>Save your settings once and use them on every device in the house.</p></div>
-        <div class="card"><h3><svg aria-hidden="true"><use href="#i-check"/></svg>Starts by itself</h3><p>Once installed, Farscape starts when your computer does, so it’s always ready.</p></div>
+        <div class="card"><h3><svg aria-hidden="true"><use href="#i-shield"/></svg>Private by design</h3><p>Your messages stay on your radio, your computer or your browser. No accounts, and nothing passes through anyone else’s server.</p></div>
       </div>
 
       <div class="callout warn" style="margin-top:44px">
         <svg aria-hidden="true"><use href="#i-shield"/></svg>
         <div>
-          <p><strong>Use it on your home network.</strong> Farscape doesn’t have a password, so anyone on the same Wi-Fi can use it. That’s great at home, but avoid running it on public or shared networks.</p>
+          <p><strong>Keep it on your own network.</strong> Farscape at home doesn’t have a password, so anyone on the same Wi-Fi can use it. The firmware’s page has one (change the default straight away), but its connection isn’t encrypted. Both are great at home, but avoid public or shared networks and don’t open them to the internet. Farscape Online keeps everything in your own browser.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Modes -->
-  <section id="modes" class="section-alt">
+  <section id="modes">
     <div class="wrap">
       <div class="section-head center">
         <span class="eyebrow">See it in action</span>
         <h2>Read your messages your way</h2>
-        <p class="lead">These are real screenshots. Try a different look at the top of the page and they change to match.</p>
+        <p class="lead">These are real screenshots, and Farscape looks and works the same online and at home. Try a different look at the top of the page and they change to match. The firmware’s own page has a lighter Chat and Timeline of its own.</p>
       </div>
 
       <article class="mode" id="mode-timeline">
@@ -236,7 +301,7 @@
           <span class="eyebrow">Phone and tablet</span>
           <h3 style="font-size:1.6rem">Made for small screens too</h3>
           <p>Farscape fits your phone and tablet, with the taps and swipes you’d expect. Add it to your home screen and it opens just like an app.</p>
-          <p>It even works on older iPads and on e-readers such as a Kindle, with a simple black-and-white view.</p>
+          <p>Installed at home or on the radio, it even works on older iPads and on e-readers such as a Kindle, with a simple black-and-white view.</p>
         </div>
       </article>
     </div>
@@ -247,9 +312,11 @@
     <div class="wrap">
       <div class="card">
         <h2>Ready to try it?</h2>
-        <p class="lead center">Farscape is free for Windows, Mac and Linux.</p>
+        <p class="lead center">Farscape is free and open source. Pick the way that suits you.</p>
         <div class="btn-row">
           <a class="btn btn-primary btn-lg" href="download.html"><svg aria-hidden="true"><use href="#i-download"/></svg><span data-os-label>Download Farscape</span></a>
+          <a class="btn btn-lg" href="https://fsapp.eastmesh.au/" rel="noopener"><svg aria-hidden="true"><use href="#i-cloud"/></svg>Use it online</a>
+          <a class="btn btn-lg" href="https://github.com/eastmesh/farscape-firmware/releases/latest" rel="noopener"><svg aria-hidden="true"><use href="#i-chip"/></svg>Get the firmware</a>
         </div>
         <p class="hero-meta" data-release-meta></p>
       </div>
@@ -263,30 +330,35 @@
   <div class="wrap">
     <div>
       <span class="wordmark" role="img" aria-label="Farscape"></span>
-      <p>Read and send your MeshCore radio messages on every screen in the house. Free and open source under the <a href="https://github.com/eastmesh/farscape/blob/main/LICENSE" rel="noopener">GPL-3.0-only</a> licence.</p>
+      <p>Read and send your MeshCore radio messages on every screen in the house. Free and open source: the apps under the <a href="https://github.com/eastmesh/farscape/blob/main/LICENSE" rel="noopener">GPL-3.0-only</a> licence, the firmware under <a href="https://github.com/eastmesh/farscape-firmware/blob/main/license.txt" rel="noopener">MIT</a>.</p>
       <p class="small">Independent software, compatible with MeshCore radios; not affiliated with or endorsed by the MeshCore project.</p>
     </div>
     <div>
       <h3>Farscape</h3>
       <ul>
         <li><a href="index.html#what">What it is</a></li>
+        <li><a href="index.html#ways">Ways to use it</a></li>
         <li><a href="index.html#features">Features</a></li>
         <li><a href="index.html#modes">See it in action</a></li>
       </ul>
     </div>
     <div>
-      <h3>Download</h3>
+      <h3>Get Farscape</h3>
       <ul>
+        <li><a href="https://fsapp.eastmesh.au/" rel="noopener">Use it online</a></li>
         <li><a href="download.html#windows">Windows</a></li>
         <li><a href="download.html#macos">Mac</a></li>
         <li><a href="download.html#linux">Linux</a></li>
         <li><a href="https://github.com/eastmesh/farscape/releases" rel="noopener">All releases on GitHub</a></li>
+        <li><a href="https://github.com/eastmesh/farscape-firmware/releases/latest" rel="noopener">Firmware for ESP32 radios</a></li>
       </ul>
     </div>
     <div>
       <h3>GitHub</h3>
       <ul>
-        <li><a href="https://github.com/eastmesh/farscape" rel="noopener">Source code</a></li>
+        <li><a href="https://github.com/eastmesh/farscape" rel="noopener">Farscape (self-hosted)</a></li>
+        <li><a href="https://github.com/eastmesh/farscape-server" rel="noopener">Farscape Online</a></li>
+        <li><a href="https://github.com/eastmesh/farscape-firmware" rel="noopener">Farscape Firmware</a></li>
         <li><a href="https://github.com/eastmesh/farscape/blob/main/INSTALL.md" rel="noopener">Install guide</a></li>
         <li><a href="https://github.com/eastmesh/farscape/issues" rel="noopener">Report an issue</a></li>
         <li><a href="https://github.com/eastmesh/farscape-theme-tool/releases/latest" rel="noopener">Farscape Theme Tool</a></li>

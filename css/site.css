@@ -229,6 +229,20 @@ section { padding: 80px 0; }
 [data-style="wire"] .how .card::before { left: 20px; top: -22px; }
 [data-style="wire"] .how .card { padding-top: 26px; margin-top: 10px; }
 
+/* ---------- Ways to use it ---------- */
+.way { display: flex; flex-direction: column; }
+.way .eyebrow { margin-bottom: 6px; }
+.way .good-for { font-size: .94rem; }
+.way ol { padding-left: 22px; margin: 0 0 1em; font-size: .94rem; }
+.way li { margin-bottom: 6px; }
+.way .needs { font-size: .86rem; color: var(--muted); }
+.way .btn-row { margin-top: auto; padding-top: 8px; }
+.compare { padding: 8px 12px; }
+.compare table { min-width: 620px; }
+.compare thead th { color: var(--accent); }
+.compare tbody th { text-transform: none; letter-spacing: 0; font-size: .92rem; color: var(--ink); font-weight: 600; white-space: nowrap; }
+.compare tr:last-child th, .compare tr:last-child td { border-bottom: 0; }
+
 /* ---------- Modes ---------- */
 .mode { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 48px; align-items: center; margin-bottom: 96px; }
 .mode:last-child { margin-bottom: 0; }

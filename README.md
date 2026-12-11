@@ -1,7 +1,10 @@
 # Farscape website
 
-The public website for [Farscape](https://github.com/eastmesh/farscape): what it is, screenshots of every mode, a live
-preview of its themes, and a downloads page that always offers the newest GitHub release.
+The public website for Farscape and the three ways to run it: [Farscape Online](https://fsapp.eastmesh.au/)
+([farscape-server](https://github.com/eastmesh/farscape-server)), the self-hosted install
+([farscape](https://github.com/eastmesh/farscape)) and [Farscape Firmware](https://github.com/eastmesh/farscape-firmware)
+for ESP32 radios. It has screenshots of every mode, a live preview of the themes, and a downloads page that always
+offers the newest GitHub release of the self-hosted app.
 
 It's a plain static site (HTML, CSS and a little JavaScript, with no build or dependencies), so any static host works:
 GitHub Pages, Netlify, Cloudflare Pages or a plain web server.
@@ -10,7 +13,7 @@ GitHub Pages, Netlify, Cloudflare Pages or a plain web server.
 
 | Page | What it has |
 |---|---|
-| `index.html` | What Farscape is in plain language, three setup steps, a few key features, screenshots of Timeline, Chat and Phone, and download links |
+| `index.html` | What Farscape is in plain language; the three ways to run it (online, self-hosted, firmware), each with three setup steps, and a table comparing them; a few key features; screenshots of Timeline, Chat and Phone; and links to all three |
 | `download.html` | The downloads landing page: a recommended button for the visitor’s OS, a card each for Windows, Mac and Linux with simple install steps, and what to do next. Checksums, build-from-source, uninstalling and every file and recent release on GitHub sit in a collapsed "For advanced users" section |
 
 ## Theme preview
