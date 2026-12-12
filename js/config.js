@@ -11,7 +11,6 @@
  */
 window.FARSCAPE_CONFIG = {
   repo: 'eastmesh/farscape',
-  themeToolRepo: 'eastmesh/farscape-theme-tool',
 
   // Offer pre-releases (betas) when there is no newer stable release. Every release so far is a beta.
   includePrereleases: true,
