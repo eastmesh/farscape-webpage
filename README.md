@@ -1,10 +1,15 @@
 # Farscape website
 
-The public website for Farscape and the three ways to run it: [Farscape Online](https://fsapp.eastmesh.au/)
-([farscape-server](https://github.com/eastmesh/farscape-server)), the self-hosted install
-([farscape](https://github.com/eastmesh/farscape)) and [Farscape Firmware](https://github.com/eastmesh/farscape-firmware)
-for ESP32 radios. It has screenshots of every mode, a live preview of the themes, and a downloads page that always
-offers the newest GitHub release of the self-hosted app.
+The public website for the Farscape family of MeshCore tools:
+
+- **Farscape Online** at [farscape.eastmesh.app](https://farscape.eastmesh.app/), also at
+  [fsapp.eastmesh.au](https://fsapp.eastmesh.au/) ([farscape-server](https://github.com/eastmesh/farscape-server))
+- **Farscape at home**, the self-hosted install ([farscape](https://github.com/eastmesh/farscape))
+- **Farscape on the radio**, firmware for ESP32 radios ([farscape-firmware](https://github.com/eastmesh/farscape-firmware))
+- **Farscape Theme Tool** ([farscape-theme-tool](https://github.com/eastmesh/farscape-theme-tool))
+
+It has screenshots of every mode, a live preview of the themes, and a downloads page that always offers the newest
+GitHub release of the self-hosted app.
 
 It's a plain static site (HTML, CSS and a little JavaScript, with no build or dependencies), so any static host works:
 GitHub Pages, Netlify, Cloudflare Pages or a plain web server.
@@ -13,7 +18,7 @@ GitHub Pages, Netlify, Cloudflare Pages or a plain web server.
 
 | Page | What it has |
 |---|---|
-| `index.html` | What Farscape is in plain language; the three ways to run it (online, self-hosted, firmware), each with three setup steps, and a table comparing them; a few key features; screenshots of Timeline, Chat and Phone; and links to all three |
+| `index.html` | The Farscape family in plain language: a card for each of the four members; Farscape Online in detail (three steps, privacy, both addresses, which browsers work, hosting your own); a table comparing Online, at home and on the radio; key features; screenshots of Timeline, Chat and Phone |
 | `download.html` | The downloads landing page: a recommended button for the visitor’s OS, a card each for Windows, Mac and Linux with simple install steps, and what to do next. Checksums, build-from-source, uninstalling and every file and recent release on GitHub sit in a collapsed "For advanced users" section |
 
 ## Theme preview
@@ -43,6 +48,13 @@ releases page instead. Results are cached for 15 minutes per browser tab.
 
 `includePrereleases` is `true` because every release so far is a beta. Set it to `false` once there are stable
 releases, to offer only those.
+
+## Deploying, and the browser cache
+
+The pages load `css/site.css` and `js/*.js` with a version on the end (`?v=20261212`). Cloudflare and browsers keep
+those files for up to four hours, so **change the version in `index.html` and `download.html` whenever you change
+the CSS or JavaScript**, or visitors get the new pages with the old scripts and styles. Any new value works; the date
+is easiest.
 
 ## Editing
 
