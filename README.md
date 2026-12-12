@@ -2,8 +2,7 @@
 
 The public website for the Farscape family of MeshCore tools:
 
-- **Farscape Online** at [farscape.eastmesh.app](https://farscape.eastmesh.app/), also at
-  [fsapp.eastmesh.au](https://fsapp.eastmesh.au/) ([farscape-server](https://github.com/eastmesh/farscape-server))
+- **Farscape Online** at [farscape.eastmesh.app](https://farscape.eastmesh.app/) ([farscape-server](https://github.com/eastmesh/farscape-server))
 - **Farscape at home**, the self-hosted install ([farscape](https://github.com/eastmesh/farscape))
 - **Serenity**, firmware that puts Farscape on ESP32 radios ([serenity](https://github.com/eastmesh/serenity), formerly farscape-firmware)
 - **Farscape Theme Tool** ([farscape-theme-tool](https://github.com/eastmesh/farscape-theme-tool))
@@ -18,7 +17,7 @@ GitHub Pages, Netlify, Cloudflare Pages or a plain web server.
 
 | Page | What it has |
 |---|---|
-| `index.html` | The Farscape family in plain language: a card for each of the four members; Farscape Online in detail (three steps, privacy, both addresses, which browsers work, hosting your own); a table comparing Online, at home and Serenity on the radio; key features; screenshots of Timeline, Chat and Phone |
+| `index.html` | The Farscape family in plain language: a card for each of the four members; Farscape Online in detail (three steps, privacy, its address, which browsers work, hosting your own); a table comparing Online, at home and Serenity on the radio; key features; screenshots of Timeline, Chat and Phone |
 | `download.html` | The downloads landing page: a recommended button for the visitor’s OS, a card each for Windows, Mac and Linux with simple install steps, and what to do next. Checksums, build-from-source, uninstalling and every file and recent release on GitHub sit in a collapsed "For advanced users" section |
 
 ## Theme preview
