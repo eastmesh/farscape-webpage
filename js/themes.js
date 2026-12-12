@@ -114,6 +114,13 @@
   function findStyle(id) { for (var i = 0; i < STYLES.length; i++) if (STYLES[i].id === id) return STYLES[i]; return null; }
   function findFamily(id) { for (var i = 0; i < FAMILIES.length; i++) if (FAMILIES[i].id === id) return FAMILIES[i]; return null; }
   function schemeLabel(id) { var f = findFamily(familyOf(id)); return (f ? f.label : id) + ' · ' + (isDark(id) ? 'Dark' : 'Light'); }
+  // As in Farscape: the menu picks the scheme and the header's sun/moon button its dark or light version.
+  // `family` in `mode`, or in its other version when it only has that one.
+  function schemeVersion(family, mode) {
+    var want = family + '-' + mode, other = family + '-' + (mode === 'light' ? 'dark' : 'light');
+    return SCHEMES[want] || !SCHEMES[other] ? want : other;
+  }
+  function modeOf(id) { return isDark(id) ? 'dark' : 'light'; }
 
   function systemDefault() {
     var mm = window.matchMedia, light = false, more = false;
@@ -160,7 +167,7 @@
     STYLES: STYLES, FAMILIES: FAMILIES, SCHEMES: SCHEMES,
     get: function () { return { style: current.style, scheme: current.scheme }; },
     apply: apply, applyTokens: applyTokens, tokens: tokens,
-    familyOf: familyOf, isDark: isDark, findStyle: findStyle, findFamily: findFamily, schemeLabel: schemeLabel,
+    familyOf: familyOf, isDark: isDark, schemeVersion: schemeVersion, findStyle: findStyle, findFamily: findFamily, schemeLabel: schemeLabel,
     shareUrl: function () {
       return location.href.split('#')[0].split('?')[0] + '?style=' + encodeURIComponent(current.style) + '&scheme=' + encodeURIComponent(current.scheme);
     }
@@ -172,32 +179,29 @@
     if (!styleSel || !schemeSel) return;
     STYLES.forEach(function (s) { var o = document.createElement('option'); o.value = s.id; o.textContent = s.label; styleSel.appendChild(o); });
     FAMILIES.forEach(function (f) {
-      ['dark', 'light'].forEach(function (b) {
-        var o = document.createElement('option'); o.value = f.id + '-' + b; o.textContent = f.label + ' · ' + (b === 'dark' ? 'Dark' : 'Light'); schemeSel.appendChild(o);
-      });
+      var o = document.createElement('option'); o.value = f.id; o.textContent = f.label; schemeSel.appendChild(o);
     });
+    var toggle = document.getElementById('colorModeToggle');
     function sync() {
-      styleSel.value = current.style; schemeSel.value = current.scheme;
-      var toggle = document.getElementById('toggleBrightness');
-      if (toggle) {
-        var dark = isDark(current.scheme);
-        toggle.setAttribute('aria-label', dark ? 'Switch to the light version of this scheme' : 'Switch to the dark version of this scheme');
-        toggle.setAttribute('title', dark ? 'Light version' : 'Dark version');
-        toggle.setAttribute('data-brightness', dark ? 'dark' : 'light');
-      }
+      styleSel.value = current.style; schemeSel.value = familyOf(current.scheme);
+      if (!toggle) return;
+      var light = !isDark(current.scheme), other = familyOf(current.scheme) + (light ? '-dark' : '-light'), pair = !!SCHEMES[other];
+      toggle.setAttribute('aria-pressed', String(light));
+      toggle.disabled = !pair;
+      toggle.title = pair ? 'Switch to ' + (light ? 'dark' : 'light') + ' mode' : 'This colour scheme only has a ' + (light ? 'light' : 'dark') + ' version';
     }
     styleSel.addEventListener('change', function () { apply(styleSel.value, current.scheme); });
-    schemeSel.addEventListener('change', function () { apply(current.style, schemeSel.value); });
-    var toggle = document.getElementById('toggleBrightness');
+    // Picking another scheme keeps dark or light.
+    schemeSel.addEventListener('change', function () { apply(current.style, schemeVersion(schemeSel.value, modeOf(current.scheme))); });
     if (toggle) toggle.addEventListener('click', function () {
-      apply(current.style, familyOf(current.scheme) + (isDark(current.scheme) ? '-light' : '-dark'));
+      apply(current.style, schemeVersion(familyOf(current.scheme), isDark(current.scheme) ? 'light' : 'dark'));
     });
     var shuffle = document.getElementById('shuffleTheme');
     if (shuffle) shuffle.addEventListener('click', function () {
-      var s, k, keys = Object.keys(SCHEMES);
+      var s, k, mode = modeOf(current.scheme);
       do {
         s = STYLES[Math.floor(Math.random() * STYLES.length)].id;
-        k = keys[Math.floor(Math.random() * keys.length)];
+        k = schemeVersion(FAMILIES[Math.floor(Math.random() * FAMILIES.length)].id, mode);
       } while (s === current.style && k === current.scheme);
       apply(s, k);
     });

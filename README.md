@@ -22,7 +22,8 @@ GitHub Pages, Netlify, Cloudflare Pages or a plain web server.
 ## Theme preview
 
 The **Theme** button in the header of every page opens a small panel with Farscape's own **Theme style** and **Colour
-scheme** menus (11 styles × 20 schemes).
+scheme** menus (11 styles × 10 schemes). As in Farscape, the scheme menu lists each scheme once, and the sun/moon button
+beside **Theme** switches it between its dark and light versions (20 in all); picking another scheme keeps the mode.
 Choosing one re-themes the whole site, and the screenshots switch to the real app in that look. The choice is
 remembered across pages, and `?style=capsule&scheme=tidepool-dark` links share a look. Like Farscape, the site starts
 on **Leaf** with **Field Notes · Dark** (High Contrast when the system asks for more contrast).

@@ -8,12 +8,12 @@
 <meta name="theme-color" content="#252f29">
 <link rel="icon" href="img/brand/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="img/brand/app-192.png">
-<link rel="stylesheet" href="css/site.css?v=20261212b">
-<script src="js/themes.js?v=20261212b"></script>
-<script src="js/config.js?v=20261212b" defer></script>
-<script src="js/releases.js?v=20261212b" defer></script>
-<script src="js/site.js?v=20261212b" defer></script>
-<script src="js/download.js?v=20261212b" defer></script>
+<link rel="stylesheet" href="css/site.css?v=20261212c">
+<script src="js/themes.js?v=20261212c"></script>
+<script src="js/config.js?v=20261212c" defer></script>
+<script src="js/releases.js?v=20261212c" defer></script>
+<script src="js/site.js?v=20261212c" defer></script>
+<script src="js/download.js?v=20261212c" defer></script>
 </head>
 <body>
 <!-- partial:icons -->
@@ -66,6 +66,7 @@
         <a class="hide-sm" href="index.html#features">Features</a>
         <a class="hide-sm" href="index.html#modes">Screenshots</a>
         <a class="gh" href="https://github.com/eastmesh/farscape" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a>
+        <button type="button" class="theme-toggle mode-toggle" id="colorModeToggle" aria-label="Light mode" aria-pressed="false" title="Switch to light mode"><svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
         <button type="button" class="theme-toggle" id="themeToggle" aria-haspopup="dialog" aria-expanded="false" aria-controls="themePanel" title="Try Farscape’s looks"><svg aria-hidden="true"><use href="#i-palette"/></svg><span>Theme</span></button>
         <a class="btn online" href="https://farscape.eastmesh.app/" rel="noopener" title="Open Farscape Online at farscape.eastmesh.app" aria-label="Use Farscape Online"><svg aria-hidden="true"><use href="#i-cloud"/></svg><span>Use online</span></a>
         <a class="btn btn-primary" href="download.html">Download</a>
@@ -77,13 +78,11 @@
       <h2 id="themePanelTitle"><svg aria-hidden="true"><use href="#i-palette"/></svg>Try Farscape’s looks</h2>
       <button type="button" class="icon-only" id="themeClose" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
     </div>
-    <p class="theme-panel-note">The whole site changes to match, screenshots included.</p>
+    <p class="theme-panel-note">The whole site changes to match, screenshots included. Switch between dark and light with the sun and moon button in the header, as in Farscape.</p>
     <label class="theme-field"><span>Theme style</span> <select id="pickStyle"></select></label>
-    <div class="theme-field"><label for="pickScheme">Colour scheme</label>
-      <span class="theme-scheme-row"><select id="pickScheme"></select><button type="button" id="toggleBrightness" class="icon-only" aria-label="Switch between dark and light"><svg class="sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="moon" aria-hidden="true"><use href="#i-moon"/></svg></button></span>
-    </div>
+    <label class="theme-field"><span>Colour scheme</span> <select id="pickScheme"></select></label>
     <div class="theme-panel-actions">
-      <button type="button" id="shuffleTheme" title="A random style and scheme"><svg aria-hidden="true"><use href="#i-shuffle"/></svg><span>Surprise me</span></button>
+      <button type="button" id="shuffleTheme" title="A random style and scheme, keeping dark or light"><svg aria-hidden="true"><use href="#i-shuffle"/></svg><span>Surprise me</span></button>
       <button type="button" id="resetTheme" title="Back to the default look"><svg aria-hidden="true"><use href="#i-reset"/></svg><span>Default look</span></button>
     </div>
   </div>
