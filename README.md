@@ -17,6 +17,7 @@ GitHub Pages, Netlify, Cloudflare Pages or a plain web server.
 | Page | What it has |
 |---|---|
 | `index.html` | The Farscape family in plain language: the YouTube video ("FARSCAPE - Powered by MeshCore"); a card for each of the three members; Farscape Online in detail (three steps, privacy, its address, which browsers work, hosting your own); a table comparing Online, at home and Serenity on the radio; key features; screenshots of Timeline, Chat and Phone |
+| `music.html` | Strudel track instruments, timeline replay, continuous backing and troubleshooting for Farscape at home |
 | `download.html` | The downloads landing page: a recommended button for the visitor’s OS, a card each for Windows, Mac and Linux with simple install steps, and what to do next. Checksums, build-from-source, uninstalling and every file and recent release on GitHub sit in a collapsed "For advanced users" section |
 
 ## Theme preview
@@ -51,13 +52,13 @@ releases, to offer only those.
 ## Deploying, and the browser cache
 
 The pages load `css/site.css` and `js/*.js` with a version on the end (`?v=20261212`). Cloudflare and browsers keep
-those files for up to four hours, so **change the version in `index.html` and `download.html` whenever you change
+those files for up to four hours, so **change the version on every affected page whenever you change
 the CSS or JavaScript**, or visitors get the new pages with the old scripts and styles. Any new value works; the date
 is easiest.
 
 ## Editing
 
-The header (with its theme panel), footer and icons are shared by both pages. Edit them in `partials/`, then run:
+The header (with its theme panel), footer and icons are shared by all pages. Edit them in `partials/`, then run:
 
 ```sh
 python3 tools/sync-partials.py
@@ -93,7 +94,7 @@ site shows in Field Notes · Dark, and the download buttons go to GitHub Release
 
 ## Hosting on GitHub Pages
 
-Settings → Pages → *Deploy from a branch* → `main` / root. This repository is private: GitHub Pages for private
+Settings → Pages → *Deploy from a branch* → `main` / root. GitHub Pages for private
 repositories needs a paid GitHub plan, and the published site is still public. To keep the repository free and private,
 host on Netlify or Cloudflare Pages instead, or make the repository public.
 
